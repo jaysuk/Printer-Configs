@@ -1,0 +1,389 @@
+power up + 00:00:01 [info] Event logging started at level warn
+power up + 00:00:01 [info] Running: STM32H743: 3.7.0-beta.2 (2026-07-30 17:51)
+power up + 00:00:03 [warn] WiFi module started
+power up + 00:00:10 [warn] WiFi module is connected to access point Jays Wifi, IP address 192.168.69.2
+power up + 00:00:12 [warn] HTTP client 192.168.68.69 login succeeded (session key 1149405415)
+2026-08-14 11:17:42 [warn] Date and time set at power up + 00:00:12
+2026-08-14 11:20:32 [warn] HTTP client 192.168.68.69 login succeeded (session key 1441405140)
+2026-08-14 11:25:44 [warn] HTTP client 192.168.68.69 login succeeded (session key 2080649820)
+2026-08-14 11:31:12 [warn] HTTP client 192.168.68.69 login succeeded (session key 2005300639)
+2026-08-14 11:35:26 [warn] HTTP client 192.168.68.69 login succeeded (session key 479483655)
+2026-08-14 11:36:12 [warn] HTTP client 192.168.68.69 login succeeded (session key 1323146041)
+2026-08-14 11:39:36 [warn] HTTP client 192.168.68.69 login succeeded (session key 922346402)
+2026-08-14 11:40:50 [warn] HTTP client 192.168.68.69 login succeeded (session key 1339014368)
+2026-08-14 11:42:37 [warn] HTTP client 192.168.68.69 login succeeded (session key 1333346063)
+2026-08-14 11:43:24 [warn] HTTP client 192.168.68.69 login succeeded (session key 555424396)
+2026-08-14 11:43:50 [warn] HTTP client 192.168.68.69 login succeeded (session key 2053893710)
+2026-08-14 11:45:25 [warn] HTTP client 192.168.68.69 login succeeded (session key 1139442092)
+2026-08-14 11:55:43 [warn] HTTP client 192.168.68.69 login succeeded (session key 1491559945)
+2026-08-14 12:00:58 [warn] HTTP client 192.168.68.69 login succeeded (session key 1071384184)
+2026-08-14 12:21:29 [warn] HTTP client 192.168.68.69 login succeeded (session key 103600393)
+2026-08-14 12:30:57 [warn] HTTP client 192.168.68.69 login succeeded (session key 1750051081)
+2026-08-14 12:36:13 [warn] HTTP client 192.168.68.69 login succeeded (session key 1172489055)
+2026-08-14 12:40:28 [warn] HTTP client 192.168.68.69 login succeeded (session key 713602513)
+2026-08-14 12:45:58 [warn] HTTP client 192.168.68.69 login succeeded (session key 1968751143)
+2026-08-14 12:51:13 [warn] HTTP client 192.168.68.69 login succeeded (session key 372427425)
+2026-08-14 12:55:29 [warn] HTTP client 192.168.68.69 login succeeded (session key 1620384617)
+2026-08-14 13:00:54 [warn] HTTP client 192.168.68.69 login succeeded (session key 1564130312)
+2026-08-14 13:04:40 [warn] HTTP client 192.168.68.69 login succeeded (session key 990830857)
+2026-08-14 13:08:40 [warn] HTTP client 192.168.68.69 login succeeded (session key 1306014761)
+2026-08-14 13:19:21 [warn] HTTP client 192.168.68.69 login succeeded (session key 759732140)
+2026-08-14 13:30:44 [warn] HTTP client 192.168.68.69 login succeeded (session key 2027795565)
+2026-08-14 13:36:08 [warn] HTTP client 192.168.68.69 login succeeded (session key 594583065)
+2026-08-14 13:41:25 [warn] HTTP client 192.168.68.69 login succeeded (session key 916163964)
+2026-08-14 13:45:38 [warn] HTTP client 192.168.68.69 login succeeded (session key 509993958)
+2026-08-14 13:46:15 [warn] HTTP client 192.168.68.69 login succeeded (session key 861216929)
+2026-08-14 13:46:58 [warn] HTTP client 192.168.68.69 login succeeded (session key 433144923)
+2026-08-14 13:48:10 [warn] HTTP client 192.168.68.69 login succeeded (session key 2044641178)
+2026-08-14 13:49:08 [warn] HTTP client 192.168.68.69 login succeeded (session key 250959352)
+2026-08-14 13:50:12 [warn] HTTP client 192.168.68.69 login succeeded (session key 215946356)
+2026-08-14 13:51:13 [warn] HTTP client 192.168.68.69 login succeeded (session key 163041862)
+2026-08-14 13:54:59 [warn] HTTP client 192.168.68.69 login succeeded (session key 55441062)
+2026-08-14 14:00:33 [warn] HTTP client 192.168.68.69 login succeeded (session key 1937509883)
+2026-08-14 14:01:35 [warn] HTTP client 192.168.68.69 login succeeded (session key 1434064120)
+2026-08-14 14:02:59 [warn] HTTP client 192.168.68.69 login succeeded (session key 1106694559)
+2026-08-14 14:05:59 [warn] HTTP client 192.168.68.69 login succeeded (session key 859586446)
+2026-08-14 14:06:28 [warn] HTTP client 192.168.68.69 login succeeded (session key 946904553)
+2026-08-14 14:11:35 [warn] HTTP client 192.168.68.69 login succeeded (session key 1770998001)
+2026-08-14 14:11:58 [warn] HTTP client 192.168.68.69 login succeeded (session key 1040055387)
+2026-08-14 14:19:26 [warn] HTTP client 192.168.68.69 login succeeded (session key 1841486376)
+2026-08-14 14:49:13 [warn] HTTP client 192.168.68.69 login succeeded (session key 327200868)
+2026-08-14 14:49:24 [warn] HTTP client 192.168.68.69 login succeeded (session key 1706852156)
+2026-08-14 14:53:03 [warn] HTTP client 192.168.68.69 login succeeded (session key 977629266)
+2026-08-14 14:55:12 [warn] HTTP client 192.168.68.69 login succeeded (session key 617690465)
+2026-08-14 16:44:50 [warn] HTTP client 192.168.68.72 login succeeded (session key 587695657)
+2026-08-14 17:04:04 [warn] HTTP client 192.168.68.72 login succeeded (session key 1123614646)
+2026-08-14 17:06:25 [warn] HTTP client 192.168.68.72 login succeeded (session key 1767647251)
+2026-08-14 17:08:50 [warn] HTTP client 192.168.68.72 login succeeded (session key 558574959)
+2026-08-14 17:13:20 [warn] HTTP client 192.168.68.72 login succeeded (session key 1318314876)
+2026-08-14 17:14:08 [warn] HTTP client 192.168.68.72 login succeeded (session key 1329334833)
+2026-08-14 17:25:14 [warn] HTTP client 192.168.68.72 login succeeded (session key 1858158490)
+2026-08-14 17:25:45 [warn] HTTP client 192.168.68.72 login succeeded (session key 1362546756)
+2026-08-14 17:26:33 [warn] HTTP client 192.168.68.72 login succeeded (session key 1705200131)
+2026-08-14 17:26:34 [warn] Error: WiFi module reported: incomplete write
+2026-08-14 17:26:34 [warn] Error: WiFi module reported: incomplete write
+2026-08-14 17:26:35 [warn] Error: WiFi module reported: incomplete write
+2026-08-14 17:26:46 [warn] HTTP client 192.168.68.72 login succeeded (session key 1129332502)
+2026-08-14 17:26:47 [warn] Error: WiFi module reported: incomplete write
+2026-08-14 17:26:47 [warn] Error: WiFi module reported: incomplete write
+2026-08-14 17:26:47 [warn] Error: WiFi module reported: incomplete write
+2026-08-14 17:26:47 [warn] Error: WiFi module reported: incomplete write
+2026-08-14 17:26:47 [warn] Error: WiFi module reported: incomplete write
+2026-08-14 17:26:47 [warn] Error: WiFi module reported: incomplete write
+2026-08-14 17:26:47 [warn] Error: WiFi module reported: incomplete write
+2026-08-14 17:26:47 [warn] Error: WiFi module reported: incomplete write
+2026-08-14 17:26:47 [warn] Error: WiFi module reported: incomplete write
+2026-08-14 17:26:47 [warn] Error: WiFi module reported: incomplete write
+2026-08-14 17:26:47 [warn] Error: WiFi module reported: incomplete write
+2026-08-14 17:26:47 [warn] Error: WiFi module reported: incomplete write
+2026-08-14 17:26:47 [warn] Error: WiFi module reported: incomplete write
+2026-08-14 17:26:47 [warn] Error: WiFi module reported: incomplete write
+2026-08-14 17:26:47 [warn] HTTP client 192.168.68.72 login succeeded (session key 1230888928)
+2026-08-14 17:26:47 [warn] Error: WiFi module reported: incomplete write
+2026-08-14 17:26:49 [warn] HTTP client 192.168.68.72 login succeeded (session key 840241345)
+2026-08-14 17:26:49 [warn] Error: WiFi module reported: incomplete write
+2026-08-14 17:26:51 [warn] HTTP client 192.168.68.72 login succeeded (session key 83822743)
+2026-08-14 17:26:51 [warn] Error: WiFi module reported: incomplete write
+2026-08-14 17:26:54 [warn] HTTP client 192.168.68.72 login succeeded (session key 59569169)
+2026-08-14 17:26:54 [warn] Error: WiFi module reported: incomplete write
+2026-08-14 17:26:56 [warn] HTTP client 192.168.68.72 login succeeded (session key 451643881)
+2026-08-14 17:26:56 [warn] Error: WiFi module reported: incomplete write
+2026-08-14 17:26:58 [warn] HTTP client 192.168.68.72 login succeeded (session key 1571499469)
+2026-08-14 17:26:58 [warn] Error: WiFi module reported: incomplete write
+2026-08-14 17:27:00 [warn] HTTP client 192.168.68.72 login succeeded (session key 290201030)
+2026-08-14 17:27:00 [warn] Error: WiFi module reported: incomplete write
+2026-08-14 17:27:02 [warn] HTTP client 192.168.68.72 login succeeded (session key 473348873)
+2026-08-14 17:27:02 [warn] Error: WiFi module reported: incomplete write
+2026-08-14 17:27:04 [warn] HTTP client 192.168.68.72 login succeeded (session key 1295080023)
+2026-08-14 17:27:04 [warn] Error: WiFi module reported: incomplete write
+2026-08-14 17:27:06 [warn] HTTP client 192.168.68.72 login succeeded (session key 1663184216)
+2026-08-14 17:27:06 [warn] Error: WiFi module reported: incomplete write
+2026-08-14 17:27:07 [warn] Error: WiFi module reported: incomplete write
+2026-08-14 17:27:07 [warn] Error: WiFi module reported: incomplete write
+2026-08-14 17:27:08 [warn] HTTP client 192.168.68.72 login succeeded (session key 1489968960)
+2026-08-14 17:27:51 [warn] Error: WiFi module reported: incomplete write
+2026-08-14 17:27:51 [warn] Error: WiFi module reported: incomplete write
+2026-08-14 17:27:51 [warn] Error: WiFi module reported: incomplete write
+2026-08-14 17:27:51 [warn] Error: WiFi module reported: incomplete write
+2026-08-14 17:27:51 [warn] Error: WiFi module reported: incomplete write
+2026-08-14 17:27:51 [warn] Error: WiFi module reported: incomplete write
+2026-08-14 17:27:51 [warn] Error: WiFi module reported: incomplete write
+2026-08-14 17:27:59 [warn] Error: WiFi module reported: incomplete write
+2026-08-14 17:28:02 [warn] HTTP client 192.168.68.72 login succeeded (session key 101503053)
+2026-08-14 17:28:04 [warn] Error: WiFi module reported: incomplete write
+2026-08-14 17:28:04 [warn] Error: WiFi module reported: incomplete write
+2026-08-14 17:28:04 [warn] Error: WiFi module reported: incomplete write
+2026-08-14 17:28:04 [warn] Error: WiFi module reported: incomplete write
+2026-08-14 17:28:04 [warn] Error: WiFi module reported: incomplete write
+2026-08-14 17:28:04 [warn] Error: WiFi module reported: incomplete write
+2026-08-14 17:28:04 [warn] Error: WiFi module reported: incomplete write
+2026-08-14 17:28:05 [warn] Error: WiFi module reported: incomplete write
+2026-08-14 17:28:05 [warn] Error: WiFi module reported: incomplete write
+2026-08-14 17:28:06 [warn] Error: WiFi module reported: incomplete write
+2026-08-14 17:28:06 [warn] HTTP client 192.168.68.72 login succeeded (session key 859796053)
+2026-08-14 17:28:06 [warn] Error: WiFi module reported: incomplete write
+2026-08-14 17:28:08 [warn] HTTP client 192.168.68.72 login succeeded (session key 174802108)
+2026-08-14 17:28:08 [warn] Error: WiFi module reported: incomplete write
+2026-08-14 17:28:10 [warn] HTTP client 192.168.68.72 login succeeded (session key 141400060)
+2026-08-14 17:28:10 [warn] Error: WiFi module reported: incomplete write
+2026-08-14 17:28:12 [warn] HTTP client 192.168.68.72 login succeeded (session key 1393894838)
+2026-08-14 17:28:12 [warn] Error: WiFi module reported: incomplete write
+2026-08-14 17:28:15 [warn] HTTP client 192.168.68.72 login succeeded (session key 291437143)
+2026-08-14 17:28:15 [warn] Error: WiFi module reported: incomplete write
+2026-08-14 17:28:15 [warn] Error: WiFi module reported: incomplete write
+2026-08-14 17:28:17 [warn] Error: WiFi module reported: incomplete write
+2026-08-14 17:28:18 [warn] Error: WiFi module reported: incomplete write
+2026-08-14 17:28:18 [warn] Error: WiFi module reported: incomplete write
+2026-08-14 17:30:24 [warn] WiFi module started
+2026-08-14 17:30:28 [warn] WiFi module is connected to access point Jays Wifi, IP address 192.168.69.2
+2026-08-14 17:30:35 [warn] HTTP client 192.168.68.72 login succeeded (session key 1921347241)
+2026-08-14 17:30:56 [warn] HTTP client 192.168.68.72 login succeeded (session key 371479548)
+2026-08-14 17:36:48 [warn] HTTP client 192.168.68.72 login succeeded (session key 721801407)
+2026-08-14 17:40:02 [warn] HTTP client 192.168.68.72 login succeeded (session key 181125546)
+2026-08-14 17:44:03 [warn] HTTP client 192.168.68.72 login succeeded (session key 1192723823)
+2026-08-14 17:45:55 [warn] HTTP client 192.168.68.72 login succeeded (session key 1496932063)
+2026-08-14 17:51:21 [warn] HTTP client 192.168.68.72 login succeeded (session key 1166258236)
+2026-08-14 17:55:34 [warn] HTTP client 192.168.68.72 login succeeded (session key 1218926283)
+2026-08-14 18:00:56 [warn] HTTP client 192.168.68.72 login succeeded (session key 1647529648)
+2026-08-14 18:06:13 [warn] HTTP client 192.168.68.72 login succeeded (session key 376649518)
+2026-08-14 18:10:31 [warn] HTTP client 192.168.68.72 login succeeded (session key 1714141317)
+2026-08-14 18:36:07 [warn] HTTP client 192.168.68.72 login succeeded (session key 1079990314)
+2026-08-14 18:50:29 [warn] HTTP client 192.168.68.72 login succeeded (session key 865422954)
+2026-08-14 18:51:45 [warn] Error: Attempting to extrude with no tool selected.
+2026-08-14 18:51:49 [warn] Error: Attempting to extrude with no tool selected.
+2026-08-14 19:00:50 [warn] HTTP client 192.168.68.72 login succeeded (session key 256846747)
+power up + 00:00:01 [info] Event logging started at level warn
+power up + 00:00:01 [info] Running: STM32H743: 3.7.0-beta.2 (2026-07-30 17:51)
+power up + 00:00:03 [warn] WiFi module started
+power up + 00:00:05 [warn] Error: Expansion board 121 stopped sending status
+power up + 00:00:07 [warn] WiFi module is connected to access point Jays Wifi, IP address 192.168.69.2
+power up + 00:00:11 [warn] HTTP client 192.168.68.72 login succeeded (session key 1272740853)
+2026-08-14 19:03:27 [warn] Date and time set at power up + 00:00:11
+2026-08-14 19:07:37 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:07:47 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:07:57 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:08:07 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:08:17 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:08:27 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:08:37 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:08:47 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:08:57 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:09:07 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:09:17 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:09:27 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:09:37 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:09:47 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:09:57 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:10:07 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:10:17 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:10:27 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:10:37 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:10:47 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:10:57 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:11:07 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:11:17 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:11:27 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:11:37 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:11:47 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:11:57 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:12:07 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:12:17 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:12:27 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:12:37 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:12:47 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:12:57 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:13:07 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:13:17 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:13:27 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:13:37 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:13:47 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:13:57 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:14:07 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:14:17 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:14:27 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:14:37 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:14:47 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:14:57 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:15:07 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:15:17 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:15:27 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:15:37 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:15:47 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:15:52 [warn] HTTP client 192.168.68.72 login succeeded (session key 2018392251)
+2026-08-14 19:15:57 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:16:07 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:16:17 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:16:27 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:16:37 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:16:47 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:16:57 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:17:07 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:17:17 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:17:27 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:17:37 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:17:47 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:17:57 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:18:07 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:18:17 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:18:27 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:18:37 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:18:48 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:18:58 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:19:08 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:19:18 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:19:28 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:19:38 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:19:48 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:19:58 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:20:08 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:20:18 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:20:28 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:20:38 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:20:48 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:20:58 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:21:05 [warn] HTTP client 192.168.68.72 login succeeded (session key 1466874545)
+2026-08-14 19:21:08 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:21:18 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:21:28 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:21:38 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:21:48 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:21:58 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:22:08 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:22:18 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:22:28 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:22:38 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:22:48 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:22:58 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:23:08 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:23:18 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:23:28 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:23:38 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:23:48 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:23:58 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:24:08 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:24:18 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:24:28 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:24:38 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:24:48 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:24:58 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:25:08 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:25:18 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:25:28 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:25:38 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:25:48 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:25:58 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:26:08 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:26:18 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:26:26 [warn] HTTP client 192.168.68.72 login succeeded (session key 648210255)
+2026-08-14 19:26:28 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:26:38 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:26:48 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:26:58 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:27:08 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:27:18 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:27:28 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:27:38 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:27:48 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:27:58 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:28:08 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:28:18 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:28:28 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:28:38 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:28:48 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:28:58 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:29:08 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:29:18 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:29:28 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:29:38 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:29:48 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:29:58 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:30:08 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:30:18 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:30:28 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:30:37 [warn] HTTP client 192.168.68.72 login succeeded (session key 285214554)
+2026-08-14 19:30:38 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:30:48 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:30:58 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:31:08 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:31:18 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:31:28 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:31:38 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:31:48 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:31:58 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:32:08 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:32:18 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:32:28 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:32:38 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:32:48 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:32:58 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:33:08 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:33:18 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:33:28 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:33:38 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:33:48 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:33:58 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:34:08 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:34:18 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:34:28 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:34:38 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:34:48 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:34:58 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:35:08 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:35:18 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:35:22 [warn] HTTP client 192.168.68.72 login succeeded (session key 417508974)
+2026-08-14 19:35:25 [warn] Error: WiFi module reported: incomplete write
+2026-08-14 19:35:27 [warn] Error: WiFi module reported: incomplete write
+2026-08-14 19:35:28 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:35:30 [warn] Error: WiFi module reported: incomplete write
+2026-08-14 19:35:31 [warn] HTTP client 192.168.68.72 login succeeded (session key 1244251269)
+2026-08-14 19:35:32 [warn] Error: WiFi module reported: incomplete write
+2026-08-14 19:35:36 [warn] HTTP client 192.168.68.72 login succeeded (session key 2082807244)
+2026-08-14 19:35:38 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:35:48 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:35:58 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:36:08 [warn] Error: in file 0:/macros/FlexibleLayouts/maintenance-daemon.g line 53 column 66: meta command: unknown variable 'flMaintLastExtruderPos'
+2026-08-14 19:52:05 [warn] HTTP client 192.168.68.72 login succeeded (session key 1757903808)
+2026-08-14 19:54:54 [warn] HTTP client 192.168.68.72 login succeeded (session key 9285630)
+2026-08-14 19:56:20 [warn] HTTP client 192.168.68.72 login succeeded (session key 1444760826)
+2026-08-14 19:58:58 [warn] HTTP client 192.168.68.72 login succeeded (session key 497605953)
+2026-08-14 20:00:08 [warn] HTTP client 192.168.68.72 login succeeded (session key 961930653)
+2026-08-14 20:00:55 [warn] HTTP client 192.168.68.72 login succeeded (session key 911590355)
+2026-08-14 20:01:09 [warn] HTTP client 192.168.68.72 login succeeded (session key 950758787)
+2026-08-14 20:10:11 [warn] HTTP client 192.168.68.72 login succeeded (session key 2124599429)
+2026-08-14 20:10:55 [warn] HTTP client 192.168.68.72 login succeeded (session key 1932004534)
+2026-08-14 20:11:25 [warn] HTTP client 192.168.68.72 login succeeded (session key 1247460298)
+2026-08-14 20:24:43 [warn] HTTP client 192.168.68.72 login succeeded (session key 182382825)
+2026-08-14 20:27:17 [warn] HTTP client 192.168.68.72 login succeeded (session key 848975506)
+2026-08-14 20:41:09 [warn] HTTP client 192.168.68.72 login succeeded (session key 849978674)
+2026-08-14 20:44:23 [warn] HTTP client 192.168.68.72 login succeeded (session key 530354074)
+2026-08-14 20:45:24 [warn] HTTP client 192.168.68.72 login succeeded (session key 1603786668)
+2026-08-14 21:01:46 [warn] HTTP client 192.168.68.72 login succeeded (session key 1775275579)
+2026-08-14 21:11:05 [warn] HTTP client 192.168.68.72 login succeeded (session key 2066348482)
+2026-08-14 21:15:18 [warn] HTTP client 192.168.68.72 login succeeded (session key 13397690)
+2026-08-14 22:20:38 [warn] HTTP client 192.168.68.72 login succeeded (session key 1836676542)
+2026-08-14 22:24:10 [warn] HTTP client 192.168.68.72 login succeeded (session key 1092699416)
+2026-08-14 22:25:53 [warn] HTTP client 192.168.68.72 login succeeded (session key 1866419215)
+power up + 00:00:01 [info] Event logging started at level warn
+power up + 00:00:01 [info] Running: STM32H743: 3.7.0-beta.2 (2026-07-30 17:51)
+power up + 00:00:03 [warn] WiFi module started
+power up + 00:00:07 [warn] WiFi module is connected to access point Jays Wifi, IP address 192.168.69.2
+power up + 00:00:17 [warn] HTTP client 192.168.68.85 login succeeded (session key 488943572)
+2026-08-15 09:31:57 [warn] Date and time set at power up + 00:00:17
+2026-08-15 09:32:29 [warn] HTTP client 192.168.68.85 login succeeded (session key 1402181182)
+2026-08-15 09:34:11 [warn] Warning: Heater 0 predicted maximum temperature at full power is 321°C
+2026-08-15 09:34:12 [warn] Warning: Heater 0 predicted maximum temperature at full power is 348°C
+2026-08-15 09:34:12 [warn] Warning: Heater 1 predicted maximum temperature at full power is 487°C
+2026-08-15 09:34:12 [warn] Warning: Heater 3 predicted maximum temperature at full power is 646°C
+2026-08-15 09:34:12 [info] Event logging stopped
+2026-08-15 09:34:12 [info] Event logging started at level warn
+2026-08-15 09:34:12 [info] Running: STM32H743: 3.7.0-beta.2 (2026-07-30 17:51)
+2026-08-15 09:36:42 [warn] HTTP client 192.168.68.85 login succeeded (session key 2121067343)
+2026-08-15 09:50:32 [warn] HTTP client 192.168.68.85 login succeeded (session key 550293601)
+2026-08-15 09:55:47 [warn] HTTP client 192.168.68.85 login succeeded (session key 1719968025)
+2026-08-15 10:21:27 [warn] HTTP client 192.168.68.85 login succeeded (session key 225223908)
+2026-08-15 10:25:40 [warn] HTTP client 192.168.68.85 login succeeded (session key 1472035742)
+2026-08-15 10:27:57 [warn] HTTP client 192.168.68.85 login succeeded (session key 1493102354)
+2026-08-15 10:32:27 [warn] HTTP client 192.168.68.85 login succeeded (session key 1224848483)
+2026-08-15 10:35:29 [warn] HTTP client 192.168.68.85 login succeeded (session key 250213639)
+2026-08-15 10:35:54 [warn] HTTP client 192.168.68.85 login succeeded (session key 567649847)
+2026-08-15 10:36:55 [warn] HTTP client 192.168.68.85 login succeeded (session key 1368618555)
