@@ -25,9 +25,9 @@ else
   set global.flMaintToolChanges = 0
 endif
 if !exists(global.flMaintPowerOnSec)
-  global flMaintPowerOnSec = 4126
+  global flMaintPowerOnSec = 14342
 else
-  set global.flMaintPowerOnSec = 4126
+  set global.flMaintPowerOnSec = 14342
 endif
 if !exists(global.flMaintFilamentErrors)
   global flMaintFilamentErrors = 0
