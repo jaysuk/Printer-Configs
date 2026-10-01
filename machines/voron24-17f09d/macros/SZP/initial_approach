@@ -1,0 +1,3 @@
+M558 K0 P11 C"124.i2c.ldc1612" F100:100:36000 T36000                                                                                                             ; approach F100 dive/backoff, travel F36000
+G31  Z3.2 X0 Y20.6 P14610                                                                                                                                        ; probe offsets + LDC trigger threshold P14610
+M558.2 S13 R219304                                                                                                                                               ; drive current S13, reading offset R219304

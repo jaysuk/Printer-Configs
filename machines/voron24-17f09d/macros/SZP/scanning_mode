@@ -1,0 +1,4 @@
+M558   K0 P11 C"124.i2c.ldc1612" F100:100:36000 T36000    ; restore normal approach speed
+M558.2 S15 R219290                                        ; drive current S15, reading offset R219290
+G31    Z3.2 P14000 X0 Y20.6                               ; restore LDC trigger threshold P14000
+M558.1 S2                                                 ; sensitivity mode 2 (normal mesh probing)
