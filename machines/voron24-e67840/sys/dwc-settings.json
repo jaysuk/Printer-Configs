@@ -1,0 +1,4161 @@
+{
+  "schemaVersion": 4,
+  "enabledPlugins": [
+    "GCodeViewerForkTest",
+    "FlexibleLayouts",
+    "ObjectModelBrowser",
+    "GCodeViewer",
+    "HeightMap"
+  ],
+  "plugins": {
+    "flexibleLayouts": {
+      "profiles": {
+        "default": {
+          "schemaVersion": 9,
+          "meta": {
+            "name": "Default"
+          },
+          "theme": {
+            "enabled": false,
+            "colors": {}
+          },
+          "pages": {
+            "/Plugins/FlexibleLayouts/p/test": {
+              "kind": "custom",
+              "grid": {
+                "cols": 12,
+                "rowHeight": 30
+              },
+              "items": [
+                {
+                  "i": "flx-msst0xdt-o72rrt",
+                  "x": 0,
+                  "y": 0,
+                  "w": 8,
+                  "h": 15,
+                  "widget": {
+                    "type": "bedMesh",
+                    "label": "Bed mesh",
+                    "color": "primary",
+                    "confirm": true,
+                    "probeIndex": 0,
+                    "fileName": "heightmap.csv"
+                  },
+                  "conditions": [],
+                  "colors": {},
+                  "typography": {},
+                  "fit": false,
+                  "autoHeight": false,
+                  "lockWhilePrinting": true,
+                  "panelChrome": true
+                },
+                {
+                  "i": "flx-msst1bmd-47tyc2",
+                  "x": 0,
+                  "y": 15,
+                  "w": 4,
+                  "h": 11,
+                  "widget": {
+                    "type": "bedTram",
+                    "label": "Bed tram",
+                    "color": "primary",
+                    "confirm": false,
+                    "command": "G32"
+                  },
+                  "conditions": [],
+                  "colors": {},
+                  "typography": {},
+                  "fit": false,
+                  "autoHeight": false,
+                  "lockWhilePrinting": true,
+                  "panelChrome": true
+                },
+                {
+                  "i": "flx-muindrlz-3co2xn",
+                  "x": 8,
+                  "y": 0,
+                  "w": 4,
+                  "h": 4,
+                  "widget": {
+                    "type": "heater",
+                    "label": "Bed",
+                    "omPath": "heat.heaters[0]",
+                    "setCommand": "M140 S{value}",
+                    "offCommand": "M140 S-273.15",
+                    "presets": [
+                      0,
+                      60,
+                      100
+                    ],
+                    "color": "primary"
+                  },
+                  "conditions": [],
+                  "colors": {},
+                  "typography": {},
+                  "fit": false,
+                  "autoHeight": false,
+                  "lockWhilePrinting": false,
+                  "panelChrome": true,
+                  "static": false
+                },
+                {
+                  "i": "flx-mvmellyt-940ntx",
+                  "x": 4,
+                  "y": 15,
+                  "w": 6,
+                  "h": 12,
+                  "widget": {
+                    "type": "firmwareUpdate",
+                    "label": "Firmware update",
+                    "color": "primary",
+                    "sourceId": "dwc"
+                  },
+                  "conditions": [],
+                  "colors": {},
+                  "typography": {},
+                  "fit": false,
+                  "autoHeight": false,
+                  "lockWhilePrinting": false,
+                  "panelChrome": true
+                },
+                {
+                  "i": "flx-mvnp0eg9-e2nibq",
+                  "x": 0,
+                  "y": 27,
+                  "w": 6,
+                  "h": 12,
+                  "widget": {
+                    "type": "toolAlign",
+                    "url": "",
+                    "refreshMs": 0,
+                    "fit": "contain",
+                    "overlay": "crosshair",
+                    "overlayColor": "#39FF14",
+                    "overlayX": 50,
+                    "overlayY": 50,
+                    "overlaySize": 60,
+                    "jogStep": 0.1,
+                    "jogFeed": 6000,
+                    "enableZ": false,
+                    "useG53": true,
+                    "travelFeed": 6000,
+                    "saveCommand": "M500"
+                  }
+                },
+                {
+                  "i": "flx-mwzl4nhn-i9bpzd",
+                  "x": 6,
+                  "y": 27,
+                  "w": 6,
+                  "h": 12,
+                  "widget": {
+                    "type": "globals",
+                    "title": "Globals",
+                    "mode": "all",
+                    "names": [],
+                    "showSearch": true,
+                    "allowEdit": true
+                  },
+                  "conditions": [],
+                  "colors": {},
+                  "typography": {},
+                  "fit": false,
+                  "autoHeight": false,
+                  "lockWhilePrinting": false,
+                  "panelChrome": true
+                }
+              ],
+              "title": "test",
+              "icon": "mdi-view-dashboard-outline",
+              "category": "control",
+              "legacyPaths": [
+                "/Plugins/FlexibleLayouts/p/flx-msin89s2-vmd3s6"
+              ]
+            },
+            "/Plugins/FlexibleLayouts/p/all-widgets": {
+              "kind": "custom",
+              "title": "All Widgets",
+              "icon": "mdi-view-grid-plus",
+              "grid": {
+                "cols": 12,
+                "rowHeight": 30
+              },
+              "items": [
+                {
+                  "i": "flx-msj6agrz-9lk5vz",
+                  "x": 0,
+                  "y": 0,
+                  "w": 3,
+                  "h": 3,
+                  "widget": {
+                    "type": "codeButton",
+                    "code": "G28",
+                    "label": "Home All",
+                    "icon": "mdi-home",
+                    "color": "primary"
+                  },
+                  "title": "codeButton"
+                },
+                {
+                  "i": "flx-msj6agrz-qsdu91",
+                  "x": 3,
+                  "y": 0,
+                  "w": 5,
+                  "h": 8,
+                  "widget": {
+                    "type": "jog",
+                    "title": "Movement",
+                    "xAxis": "X",
+                    "yAxis": "Y",
+                    "zAxis": "Z",
+                    "xySteps": [
+                      100,
+                      10,
+                      1,
+                      0.1
+                    ],
+                    "zSteps": [
+                      10,
+                      1,
+                      0.1
+                    ],
+                    "zFeedrate": 600,
+                    "showZ": true,
+                    "showHome": true,
+                    "showFeedrate": true,
+                    "showMotorsOff": false,
+                    "color": "primary",
+                    "xFeedrate": 3000,
+                    "yFeedrate": 3000
+                  },
+                  "title": "jog"
+                },
+                {
+                  "i": "flx-msj6agrz-lsx01j",
+                  "x": 0,
+                  "y": 8,
+                  "w": 6,
+                  "h": 9,
+                  "widget": {
+                    "type": "octopusJog",
+                    "title": "8-Arm Jog",
+                    "xAxis": "X",
+                    "yAxis": "Y",
+                    "zAxis": "Z",
+                    "xySteps": [
+                      100,
+                      10,
+                      1,
+                      0.1
+                    ],
+                    "zSteps": [
+                      10,
+                      1,
+                      0.1
+                    ],
+                    "zFeedrate": 600,
+                    "showZ": true,
+                    "showHome": true,
+                    "showFeedrate": true,
+                    "showMotorsOff": false,
+                    "showDiagonals": true,
+                    "showDistanceBullets": true,
+                    "showDro": false,
+                    "color": "primary",
+                    "xFeedrate": 3000,
+                    "yFeedrate": 3000
+                  },
+                  "title": "octopusJog"
+                },
+                {
+                  "i": "flx-msj6agrz-rylds5",
+                  "x": 6,
+                  "y": 8,
+                  "w": 4,
+                  "h": 2,
+                  "widget": {
+                    "type": "slider",
+                    "label": "Fan",
+                    "omPath": "fans[0].requestedValue",
+                    "scale": 100,
+                    "offset": 0,
+                    "min": 0,
+                    "max": 100,
+                    "step": 1,
+                    "unit": "%",
+                    "command": "M106 P0 S{value}",
+                    "live": false,
+                    "color": "primary"
+                  },
+                  "title": "slider"
+                },
+                {
+                  "i": "flx-msj6agrz-ncx13r",
+                  "x": 0,
+                  "y": 17,
+                  "w": 3,
+                  "h": 2,
+                  "widget": {
+                    "type": "toggle",
+                    "label": "ATX power",
+                    "omPath": "state.atxPower",
+                    "onCommand": "M80",
+                    "offCommand": "M81",
+                    "variant": "switch",
+                    "color": "primary"
+                  },
+                  "title": "toggle"
+                },
+                {
+                  "i": "flx-msj6agrz-ttaxmp",
+                  "x": 3,
+                  "y": 17,
+                  "w": 3,
+                  "h": 2,
+                  "widget": {
+                    "type": "stepper",
+                    "label": "Babystep Z",
+                    "mode": "relative",
+                    "omPath": "move.axes[2].babystep",
+                    "step": 0.05,
+                    "precision": 3,
+                    "unit": "mm",
+                    "command": "M290 Z{value}",
+                    "color": "primary"
+                  },
+                  "title": "stepper"
+                },
+                {
+                  "i": "flx-msj6agrz-quazap",
+                  "x": 6,
+                  "y": 17,
+                  "w": 4,
+                  "h": 2,
+                  "widget": {
+                    "type": "input",
+                    "label": "Set value",
+                    "mode": "command",
+                    "commandTemplate": "M104 S{value}",
+                    "inputKind": "number",
+                    "color": "primary"
+                  },
+                  "title": "input"
+                },
+                {
+                  "i": "flx-msj6agrz-nbvka7",
+                  "x": 0,
+                  "y": 19,
+                  "w": 4,
+                  "h": 9,
+                  "widget": {
+                    "type": "neopixel",
+                    "title": "LEDs",
+                    "stripMode": "auto",
+                    "ledCount": 30,
+                    "showCount": true,
+                    "showPerLed": true,
+                    "color": "primary"
+                  },
+                  "title": "neopixel"
+                },
+                {
+                  "i": "flx-msj6agrz-jjx4t5",
+                  "x": 4,
+                  "y": 19,
+                  "w": 4,
+                  "h": 5,
+                  "widget": {
+                    "type": "extruder",
+                    "label": "Extruder",
+                    "amounts": [
+                      1,
+                      5,
+                      10,
+                      50
+                    ],
+                    "mode": "length",
+                    "feedrate": 300,
+                    "flowRate": 5,
+                    "filamentDiameter": 1.75,
+                    "tool": null,
+                    "color": "primary"
+                  },
+                  "title": "extruder"
+                },
+                {
+                  "i": "flx-msj6agrz-xs4ik1",
+                  "x": 8,
+                  "y": 19,
+                  "w": 4,
+                  "h": 4,
+                  "widget": {
+                    "type": "fan",
+                    "label": "Fan",
+                    "fanIndex": 0,
+                    "color": "primary"
+                  },
+                  "title": "fan"
+                },
+                {
+                  "i": "flx-msj6agrz-67riab",
+                  "x": 0,
+                  "y": 28,
+                  "w": 4,
+                  "h": 4,
+                  "widget": {
+                    "type": "heater",
+                    "label": "Bed",
+                    "omPath": "heat.heaters[0]",
+                    "setCommand": "M140 S{value}",
+                    "offCommand": "M140 S-273.15",
+                    "presets": [
+                      0,
+                      60,
+                      100
+                    ],
+                    "color": "primary"
+                  },
+                  "title": "heater"
+                },
+                {
+                  "i": "flx-msj6agrz-ssik3v",
+                  "x": 4,
+                  "y": 28,
+                  "w": 4,
+                  "h": 4,
+                  "widget": {
+                    "type": "spindle",
+                    "label": "Spindle",
+                    "spindleIndex": 0,
+                    "color": "primary"
+                  },
+                  "title": "spindle"
+                },
+                {
+                  "i": "flx-msj6agrz-pqmrvl",
+                  "x": 8,
+                  "y": 28,
+                  "w": 4,
+                  "h": 7,
+                  "widget": {
+                    "type": "wcs",
+                    "label": "Work offsets",
+                    "axes": [
+                      "X",
+                      "Y",
+                      "Z"
+                    ],
+                    "color": "primary",
+                    "showMachine": true,
+                    "goto": true,
+                    "precision": 2
+                  },
+                  "title": "wcs"
+                },
+                {
+                  "i": "flx-msj6agrz-y9vub9",
+                  "x": 0,
+                  "y": 35,
+                  "w": 8,
+                  "h": 12,
+                  "widget": {
+                    "type": "wcsTable",
+                    "label": "WCS table",
+                    "color": "primary",
+                    "axes": [
+                      "X",
+                      "Y",
+                      "Z"
+                    ],
+                    "precision": 2,
+                    "names": [],
+                    "showCopy": true,
+                    "showRotation": true
+                  },
+                  "title": "wcsTable"
+                },
+                {
+                  "i": "flx-msj6agrz-9hv1u4",
+                  "x": 8,
+                  "y": 35,
+                  "w": 4,
+                  "h": 7,
+                  "widget": {
+                    "type": "probe",
+                    "label": "Touch probe",
+                    "color": "primary",
+                    "diameter": 6,
+                    "corner": "FL",
+                    "confirm": true,
+                    "ops": [
+                      "z",
+                      "x",
+                      "y",
+                      "corner"
+                    ]
+                  },
+                  "title": "probe"
+                },
+                {
+                  "i": "flx-msj6agrz-aj017t",
+                  "x": 0,
+                  "y": 47,
+                  "w": 6,
+                  "h": 10,
+                  "widget": {
+                    "type": "bedMesh",
+                    "label": "Bed mesh",
+                    "color": "primary",
+                    "confirm": true,
+                    "probeIndex": 0,
+                    "fileName": "heightmap.csv"
+                  },
+                  "title": "bedMesh"
+                },
+                {
+                  "i": "flx-msj6agrz-xdl0wu",
+                  "x": 6,
+                  "y": 47,
+                  "w": 4,
+                  "h": 5,
+                  "widget": {
+                    "type": "bedTram",
+                    "label": "Bed tram",
+                    "color": "primary",
+                    "confirm": true,
+                    "command": "G32"
+                  },
+                  "title": "bedTram"
+                },
+                {
+                  "i": "flx-msj6agrz-m1hxsj",
+                  "x": 0,
+                  "y": 57,
+                  "w": 5,
+                  "h": 11,
+                  "widget": {
+                    "type": "xyzProbe",
+                    "label": "XYZ probe",
+                    "color": "primary",
+                    "confirm": true,
+                    "endmillDiameter": 6.35,
+                    "plateWidth": 60,
+                    "plateHeight": 60,
+                    "plateThickness": 5,
+                    "xOffset": 10,
+                    "yOffset": 10,
+                    "feedrate": 500,
+                    "searchMargin": 10,
+                    "probeIndex": 0
+                  },
+                  "title": "xyzProbe"
+                },
+                {
+                  "i": "flx-msj6agrz-b79ro2",
+                  "x": 5,
+                  "y": 57,
+                  "w": 6,
+                  "h": 13,
+                  "widget": {
+                    "type": "probeRoutines",
+                    "label": "Probe routines",
+                    "color": "primary",
+                    "feedFast": 300,
+                    "feedSlow": 60,
+                    "searchDistance": 10,
+                    "backoff": 1
+                  },
+                  "title": "probeRoutines"
+                },
+                {
+                  "i": "flx-msj6agrz-dpsso7",
+                  "x": 0,
+                  "y": 70,
+                  "w": 5,
+                  "h": 11,
+                  "widget": {
+                    "type": "surfacing",
+                    "label": "Surfacing",
+                    "color": "primary",
+                    "width": 100,
+                    "height": 100,
+                    "toolDiameter": 6,
+                    "stepoverPercent": 40,
+                    "depthPerPass": 0.5,
+                    "totalDepth": 0.5,
+                    "clearance": 5,
+                    "feed": 1000,
+                    "direction": "x",
+                    "spindleRpm": 0,
+                    "confirm": true
+                  },
+                  "title": "surfacing"
+                },
+                {
+                  "i": "flx-msj6agrz-2t31l3",
+                  "x": 5,
+                  "y": 70,
+                  "w": 4,
+                  "h": 14,
+                  "widget": {
+                    "type": "machineHealth",
+                    "title": "Machine health",
+                    "showPower": true,
+                    "showRam": true,
+                    "showUptime": true,
+                    "showNetwork": true,
+                    "showProbes": true
+                  },
+                  "title": "machineHealth"
+                },
+                {
+                  "i": "flx-msj6agrz-b77c6v",
+                  "x": 0,
+                  "y": 84,
+                  "w": 4,
+                  "h": 6,
+                  "widget": {
+                    "type": "maintenanceWidget",
+                    "label": "Maintenance",
+                    "color": "primary"
+                  },
+                  "title": "maintenanceWidget"
+                },
+                {
+                  "i": "flx-msj6agrz-pugjuv",
+                  "x": 4,
+                  "y": 84,
+                  "w": 6,
+                  "h": 12,
+                  "widget": {
+                    "type": "preflight",
+                    "label": "Preflight",
+                    "color": "primary",
+                    "defaultFile": "0:/gcodes/Bonjour_Script_Cursive_Typography_French_Greeting_Word--french-typography-travel-france-welcome.gcode",
+                    "rapidRate": 3000
+                  },
+                  "title": "preflight"
+                },
+                {
+                  "i": "flx-msj6agrz-0hm02f",
+                  "x": 0,
+                  "y": 96,
+                  "w": 7,
+                  "h": 12,
+                  "widget": {
+                    "type": "toolpath",
+                    "label": "Toolpath",
+                    "color": "primary",
+                    "defaultFile": "0:/gcodes/Bonjour_Script_Cursive_Typography_French_Greeting_Word--french-typography-travel-france-welcome.gcode",
+                    "safeZ": 10
+                  },
+                  "title": "toolpath"
+                },
+                {
+                  "i": "flx-msj6agrz-dfyvnd",
+                  "x": 0,
+                  "y": 108,
+                  "w": 6,
+                  "h": 12,
+                  "widget": {
+                    "type": "firmwareUpdate",
+                    "label": "Firmware update",
+                    "color": "primary",
+                    "includePrereleases": true
+                  },
+                  "title": "firmwareUpdate"
+                },
+                {
+                  "i": "flx-msj6agrz-zd66df",
+                  "x": 6,
+                  "y": 108,
+                  "w": 4,
+                  "h": 3,
+                  "widget": {
+                    "type": "toolSelect",
+                    "label": "Tools",
+                    "color": "primary"
+                  },
+                  "title": "toolSelect"
+                },
+                {
+                  "i": "flx-msj6agrz-ie16wt",
+                  "x": 0,
+                  "y": 120,
+                  "w": 6,
+                  "h": 12,
+                  "widget": {
+                    "type": "toolAlign",
+                    "url": "",
+                    "refreshMs": 0,
+                    "fit": "contain",
+                    "overlay": "crosshair",
+                    "overlayColor": "#39FF14",
+                    "overlayX": 50,
+                    "overlayY": 50,
+                    "overlaySize": 60,
+                    "jogStep": 0.1,
+                    "jogFeed": 6000,
+                    "enableZ": false,
+                    "useG53": true,
+                    "travelFeed": 6000,
+                    "saveCommand": "M500"
+                  },
+                  "title": "toolAlign"
+                },
+                {
+                  "i": "flx-msj6agrz-q4o16i",
+                  "x": 6,
+                  "y": 120,
+                  "w": 4,
+                  "h": 4,
+                  "widget": {
+                    "type": "builtinPanel",
+                    "component": "JobControlPanel"
+                  },
+                  "title": "jobControl"
+                },
+                {
+                  "i": "flx-msj6agrz-7s0fba",
+                  "x": 0,
+                  "y": 132,
+                  "w": 4,
+                  "h": 5,
+                  "widget": {
+                    "type": "macros",
+                    "folder": "",
+                    "columns": 2,
+                    "color": "primary"
+                  },
+                  "title": "macros"
+                },
+                {
+                  "i": "flx-msj6agrz-e659cl",
+                  "x": 4,
+                  "y": 132,
+                  "w": 4,
+                  "h": 6,
+                  "widget": {
+                    "type": "files",
+                    "folder": "0:/gcodes",
+                    "columns": 1,
+                    "startCommand": "M32 \"{path}\"",
+                    "thumbnails": true,
+                    "color": "primary"
+                  },
+                  "title": "files"
+                },
+                {
+                  "i": "flx-msj6agrz-v4l6qq",
+                  "x": 0,
+                  "y": 138,
+                  "w": 6,
+                  "h": 5,
+                  "widget": {
+                    "type": "console",
+                    "placeholder": "Send code…"
+                  },
+                  "title": "console"
+                },
+                {
+                  "i": "flx-msj6agrz-8uaguo",
+                  "x": 6,
+                  "y": 138,
+                  "w": 6,
+                  "h": 2,
+                  "widget": {
+                    "type": "consoleInput",
+                    "placeholder": "Send code…"
+                  },
+                  "title": "consoleInput"
+                },
+                {
+                  "i": "flx-msj6agrz-5mfm07",
+                  "x": 0,
+                  "y": 143,
+                  "w": 6,
+                  "h": 5,
+                  "widget": {
+                    "type": "console",
+                    "showInput": false
+                  },
+                  "title": "consoleOutput"
+                },
+                {
+                  "i": "flx-msj6agrz-x754qq",
+                  "x": 6,
+                  "y": 143,
+                  "w": 3,
+                  "h": 4,
+                  "widget": {
+                    "type": "value",
+                    "omPath": "",
+                    "label": "Value",
+                    "display": "number",
+                    "precision": 1
+                  },
+                  "title": "value"
+                },
+                {
+                  "i": "flx-msj6agrz-a62nsf",
+                  "x": 9,
+                  "y": 143,
+                  "w": 3,
+                  "h": 6,
+                  "widget": {
+                    "type": "dro",
+                    "title": "Position",
+                    "axes": [],
+                    "coord": "work",
+                    "precision": 2
+                  },
+                  "title": "dro"
+                },
+                {
+                  "i": "flx-msj6agrz-ido9y6",
+                  "x": 0,
+                  "y": 149,
+                  "w": 4,
+                  "h": 4,
+                  "widget": {
+                    "type": "table",
+                    "title": "Status",
+                    "rows": [
+                      {
+                        "label": "Bed",
+                        "omPath": "heat.heaters[0].current",
+                        "unit": "°C",
+                        "precision": 1
+                      },
+                      {
+                        "label": "Tool",
+                        "omPath": "heat.heaters[1].current",
+                        "unit": "°C",
+                        "precision": 1
+                      }
+                    ]
+                  },
+                  "title": "table"
+                },
+                {
+                  "i": "flx-msj6agrz-rtd5x0",
+                  "x": 4,
+                  "y": 149,
+                  "w": 5,
+                  "h": 4,
+                  "widget": {
+                    "type": "gaugeCluster",
+                    "title": "Temperatures",
+                    "gauges": [
+                      {
+                        "label": "Bed",
+                        "omPath": "heat.heaters[0].current",
+                        "min": 0,
+                        "max": 120,
+                        "unit": "°C",
+                        "color": "primary"
+                      },
+                      {
+                        "label": "Tool",
+                        "omPath": "heat.heaters[1].current",
+                        "min": 0,
+                        "max": 300,
+                        "unit": "°C",
+                        "color": "error"
+                      }
+                    ]
+                  },
+                  "title": "gaugeCluster"
+                },
+                {
+                  "i": "flx-msj6agrz-yaw855",
+                  "x": 0,
+                  "y": 153,
+                  "w": 4,
+                  "h": 2,
+                  "widget": {
+                    "type": "progress",
+                    "label": "Progress",
+                    "omPath": "job.filePosition",
+                    "maxPath": "job.file.size",
+                    "showValue": true,
+                    "color": "primary"
+                  },
+                  "title": "progress"
+                },
+                {
+                  "i": "flx-msj6agrz-3b248a",
+                  "x": 4,
+                  "y": 153,
+                  "w": 3,
+                  "h": 2,
+                  "widget": {
+                    "type": "status",
+                    "label": "Status",
+                    "omPath": "state.status",
+                    "states": [
+                      {
+                        "operator": "eq",
+                        "value": "processing",
+                        "color": "success",
+                        "label": "Printing",
+                        "icon": "mdi-printer-3d"
+                      },
+                      {
+                        "operator": "eq",
+                        "value": "paused",
+                        "color": "warning",
+                        "label": "Paused",
+                        "icon": "mdi-pause"
+                      },
+                      {
+                        "operator": "eq",
+                        "value": "idle",
+                        "color": "info",
+                        "label": "Idle",
+                        "icon": "mdi-check"
+                      },
+                      {
+                        "operator": "eq",
+                        "value": "halted",
+                        "color": "error",
+                        "label": "Halted",
+                        "icon": "mdi-alert"
+                      }
+                    ],
+                    "defaultColor": "grey",
+                    "defaultLabel": "—",
+                    "defaultIcon": "mdi-help"
+                  },
+                  "title": "status"
+                },
+                {
+                  "i": "flx-msj6agrz-kwpf8y",
+                  "x": 7,
+                  "y": 153,
+                  "w": 4,
+                  "h": 3,
+                  "widget": {
+                    "type": "indicators",
+                    "title": "Sensors",
+                    "columns": 2,
+                    "items": [
+                      {
+                        "label": "Z probe",
+                        "omPath": "sensors.probes[0].value[0]",
+                        "trueColor": "success",
+                        "falseColor": "grey",
+                        "trueIcon": "mdi-circle",
+                        "falseIcon": "mdi-circle-outline"
+                      }
+                    ]
+                  },
+                  "title": "indicators"
+                },
+                {
+                  "i": "flx-msj6agrz-hdzsrt",
+                  "x": 0,
+                  "y": 156,
+                  "w": 6,
+                  "h": 6,
+                  "widget": {
+                    "type": "chart",
+                    "title": "Chart",
+                    "series": [
+                      {
+                        "omPath": "heat.heaters[1].current",
+                        "label": "Tool",
+                        "color": "primary"
+                      }
+                    ],
+                    "windowSeconds": 120,
+                    "intervalMs": 1000
+                  },
+                  "title": "chart"
+                },
+                {
+                  "i": "flx-msj6agrz-vuee5z",
+                  "x": 6,
+                  "y": 156,
+                  "w": 4,
+                  "h": 3,
+                  "widget": {
+                    "type": "sparkline",
+                    "title": "Trend",
+                    "series": [
+                      {
+                        "omPath": "heat.heaters[1].current",
+                        "color": "primary"
+                      }
+                    ],
+                    "windowSeconds": 120,
+                    "intervalMs": 1000
+                  },
+                  "title": "sparkline"
+                },
+                {
+                  "i": "flx-msj6agrz-7wcnhd",
+                  "x": 0,
+                  "y": 162,
+                  "w": 3,
+                  "h": 2,
+                  "widget": {
+                    "type": "clock",
+                    "label": "",
+                    "mode": "time",
+                    "format": "24"
+                  },
+                  "title": "clock"
+                },
+                {
+                  "i": "flx-msj6agrz-07mf2w",
+                  "x": 3,
+                  "y": 162,
+                  "w": 5,
+                  "h": 2,
+                  "widget": {
+                    "type": "alert",
+                    "omPath": "",
+                    "operator": "truthy",
+                    "severity": "warning",
+                    "message": "Alert",
+                    "icon": "mdi-alert"
+                  },
+                  "title": "alert"
+                },
+                {
+                  "i": "flx-msj6agrz-lpods4",
+                  "x": 0,
+                  "y": 164,
+                  "w": 5,
+                  "h": 3,
+                  "widget": {
+                    "type": "messageBox",
+                    "title": ""
+                  },
+                  "title": "messageBox"
+                },
+                {
+                  "i": "flx-msj6agrz-emhbj3",
+                  "x": 5,
+                  "y": 164,
+                  "w": 5,
+                  "h": 4,
+                  "widget": {
+                    "type": "note",
+                    "content": "# Note\n\nEdit in the widget settings. Supports **bold**, *italic*, `code`, lists and [links](https://duet3d.com)."
+                  },
+                  "title": "note"
+                },
+                {
+                  "i": "flx-msj6agrz-pkenoz",
+                  "x": 0,
+                  "y": 168,
+                  "w": 6,
+                  "h": 5,
+                  "widget": {
+                    "type": "eventLog",
+                    "rows": 8
+                  },
+                  "title": "eventLog"
+                },
+                {
+                  "i": "flx-msj6agrz-yvrkza",
+                  "x": 6,
+                  "y": 168,
+                  "w": 4,
+                  "h": 2,
+                  "widget": {
+                    "type": "label",
+                    "variant": "heading",
+                    "content": "Heading",
+                    "align": "center"
+                  },
+                  "title": "label"
+                },
+                {
+                  "i": "flx-msj6ags0-ngco9h",
+                  "x": 0,
+                  "y": 173,
+                  "w": 6,
+                  "h": 6,
+                  "widget": {
+                    "type": "webcam",
+                    "url": "",
+                    "refreshMs": 1000,
+                    "fit": "contain",
+                    "fullscreen": true
+                  },
+                  "title": "webcam"
+                },
+                {
+                  "i": "flx-msj6ags0-o1p8oe",
+                  "x": 6,
+                  "y": 173,
+                  "w": 4,
+                  "h": 5,
+                  "widget": {
+                    "type": "thumbnail",
+                    "title": "",
+                    "fit": "contain",
+                    "source": "job"
+                  },
+                  "title": "thumbnail"
+                },
+                {
+                  "i": "flx-msj6ags0-9ihyff",
+                  "x": 0,
+                  "y": 179,
+                  "w": 6,
+                  "h": 6,
+                  "widget": {
+                    "type": "hotspot",
+                    "url": "",
+                    "regions": []
+                  },
+                  "title": "hotspot"
+                },
+                {
+                  "i": "flx-msj6ags0-t01654",
+                  "x": 6,
+                  "y": 179,
+                  "w": 4,
+                  "h": 2,
+                  "widget": {
+                    "type": "http",
+                    "label": "Endpoint",
+                    "url": "",
+                    "pollMs": 5000,
+                    "jsonPath": "",
+                    "prefix": "",
+                    "suffix": ""
+                  },
+                  "title": "http"
+                },
+                {
+                  "i": "flx-msj6ags0-hgq8e4",
+                  "x": 0,
+                  "y": 185,
+                  "w": 6,
+                  "h": 8,
+                  "widget": {
+                    "type": "web",
+                    "url": ""
+                  },
+                  "title": "web"
+                },
+                {
+                  "i": "flx-msj6ags0-fe1ffv",
+                  "x": 6,
+                  "y": 185,
+                  "w": 6,
+                  "h": 6,
+                  "widget": {
+                    "type": "group",
+                    "title": "Custom panel",
+                    "items": [],
+                    "cols": 12,
+                    "rowHeight": 30
+                  },
+                  "title": "group"
+                },
+                {
+                  "i": "flx-msj6ags0-912enx",
+                  "x": 0,
+                  "y": 193,
+                  "w": 5,
+                  "h": 6,
+                  "widget": {
+                    "type": "globals",
+                    "title": "Globals",
+                    "mode": "all",
+                    "names": [],
+                    "showSearch": true,
+                    "allowEdit": true
+                  },
+                  "title": "globals"
+                },
+                {
+                  "i": "flx-msj6ags0-w9hfqz",
+                  "x": 5,
+                  "y": 193,
+                  "w": 3,
+                  "h": 2,
+                  "widget": {
+                    "type": "profileSwitch",
+                    "label": "Profile",
+                    "variant": "select"
+                  },
+                  "title": "profileSwitch"
+                },
+                {
+                  "i": "flx-msj6ags0-3wpwfs",
+                  "x": 8,
+                  "y": 193,
+                  "w": 3,
+                  "h": 2,
+                  "widget": {
+                    "type": "themeToggle",
+                    "label": "Dark",
+                    "variant": "switch"
+                  },
+                  "title": "themeToggle"
+                },
+                {
+                  "i": "flx-msj6ags0-l6aesw",
+                  "x": 0,
+                  "y": 199,
+                  "w": 5,
+                  "h": 1,
+                  "widget": {
+                    "type": "codeInput"
+                  },
+                  "title": "codeInput"
+                },
+                {
+                  "i": "flx-msj6ags0-pc1uc0",
+                  "x": 5,
+                  "y": 199,
+                  "w": 2,
+                  "h": 1,
+                  "widget": {
+                    "type": "editModeToggle"
+                  },
+                  "title": "editModeToggle"
+                },
+                {
+                  "i": "flx-msj6ags0-xhy219",
+                  "x": 7,
+                  "y": 199,
+                  "w": 2,
+                  "h": 1,
+                  "widget": {
+                    "type": "uploadButton"
+                  },
+                  "title": "uploadButton"
+                },
+                {
+                  "i": "flx-msj6ags0-fke1q7",
+                  "x": 9,
+                  "y": 199,
+                  "w": 2,
+                  "h": 1,
+                  "widget": {
+                    "type": "accessChip"
+                  },
+                  "title": "accessChip"
+                },
+                {
+                  "i": "flx-msj6ags0-18lu7l",
+                  "x": 0,
+                  "y": 200,
+                  "w": 6,
+                  "h": 9,
+                  "widget": {
+                    "type": "builtinPanel",
+                    "component": "StatusPanel"
+                  },
+                  "title": "StatusPanel"
+                },
+                {
+                  "i": "flx-msj6ags0-ktijpl",
+                  "x": 6,
+                  "y": 200,
+                  "w": 6,
+                  "h": 8,
+                  "widget": {
+                    "type": "builtinPanel",
+                    "component": "ToolsPanel"
+                  },
+                  "title": "ToolsPanel"
+                },
+                {
+                  "i": "flx-msj6ags0-lgkj5u",
+                  "x": 0,
+                  "y": 209,
+                  "w": 8,
+                  "h": 9,
+                  "widget": {
+                    "type": "builtinPanel",
+                    "component": "MovementPanel"
+                  },
+                  "title": "MovementPanel"
+                },
+                {
+                  "i": "flx-msj6ags0-nf4z8o",
+                  "x": 0,
+                  "y": 218,
+                  "w": 6,
+                  "h": 7,
+                  "widget": {
+                    "type": "builtinPanel",
+                    "component": "ExtrudePanel"
+                  },
+                  "title": "ExtrudePanel"
+                },
+                {
+                  "i": "flx-msj6ags0-fdioz2",
+                  "x": 6,
+                  "y": 218,
+                  "w": 6,
+                  "h": 5,
+                  "widget": {
+                    "type": "builtinPanel",
+                    "component": "FanPanel"
+                  },
+                  "title": "FanPanel"
+                },
+                {
+                  "i": "flx-msj6ags0-d1evnc",
+                  "x": 0,
+                  "y": 225,
+                  "w": 6,
+                  "h": 7,
+                  "widget": {
+                    "type": "builtinPanel",
+                    "component": "FansPanel"
+                  },
+                  "title": "FansPanel"
+                },
+                {
+                  "i": "flx-msj6ags0-jbm9w1",
+                  "x": 6,
+                  "y": 225,
+                  "w": 3,
+                  "h": 4,
+                  "widget": {
+                    "type": "builtinPanel",
+                    "component": "ATXPanel"
+                  },
+                  "title": "ATXPanel"
+                },
+                {
+                  "i": "flx-msj6ags0-na79aw",
+                  "x": 0,
+                  "y": 232,
+                  "w": 4,
+                  "h": 4,
+                  "widget": {
+                    "type": "builtinPanel",
+                    "component": "BabystepPanel"
+                  },
+                  "title": "BabystepPanel"
+                },
+                {
+                  "i": "flx-msj6ags0-eqyiua",
+                  "x": 4,
+                  "y": 232,
+                  "w": 4,
+                  "h": 4,
+                  "widget": {
+                    "type": "builtinPanel",
+                    "component": "SpeedFactorPanel"
+                  },
+                  "title": "SpeedFactorPanel"
+                },
+                {
+                  "i": "flx-msj6ags0-fdo20p",
+                  "x": 8,
+                  "y": 232,
+                  "w": 4,
+                  "h": 5,
+                  "widget": {
+                    "type": "builtinPanel",
+                    "component": "ExtrusionFactorsPanel"
+                  },
+                  "title": "ExtrusionFactorsPanel"
+                },
+                {
+                  "i": "flx-msj6ags0-eercoo",
+                  "x": 0,
+                  "y": 237,
+                  "w": 4,
+                  "h": 4,
+                  "widget": {
+                    "type": "builtinPanel",
+                    "component": "SpindleSpeedPanel"
+                  },
+                  "title": "SpindleSpeedPanel"
+                },
+                {
+                  "i": "flx-msj6ags0-dswo26",
+                  "x": 4,
+                  "y": 237,
+                  "w": 6,
+                  "h": 6,
+                  "widget": {
+                    "type": "builtinPanel",
+                    "component": "CNCAxesPosition"
+                  },
+                  "title": "CNCAxesPosition"
+                },
+                {
+                  "i": "flx-msj6ags0-zbyba1",
+                  "x": 0,
+                  "y": 243,
+                  "w": 6,
+                  "h": 6,
+                  "widget": {
+                    "type": "builtinPanel",
+                    "component": "JobControlPanel"
+                  },
+                  "title": "JobControlPanel"
+                },
+                {
+                  "i": "flx-msj6ags0-2laddw",
+                  "x": 6,
+                  "y": 243,
+                  "w": 6,
+                  "h": 7,
+                  "widget": {
+                    "type": "builtinPanel",
+                    "component": "JobInfoPanel"
+                  },
+                  "title": "JobInfoPanel"
+                },
+                {
+                  "i": "flx-msj6ags0-zecdvi",
+                  "x": 0,
+                  "y": 250,
+                  "w": 6,
+                  "h": 5,
+                  "widget": {
+                    "type": "builtinPanel",
+                    "component": "JobTimesPanel"
+                  },
+                  "title": "JobTimesPanel"
+                },
+                {
+                  "i": "flx-msj6ags0-0al47w",
+                  "x": 6,
+                  "y": 250,
+                  "w": 6,
+                  "h": 8,
+                  "widget": {
+                    "type": "builtinPanel",
+                    "component": "WebcamPanel"
+                  },
+                  "title": "WebcamPanel"
+                },
+                {
+                  "i": "flx-msj6ags0-f1ab3j",
+                  "x": 0,
+                  "y": 258,
+                  "w": 4,
+                  "h": 9,
+                  "widget": {
+                    "type": "builtinPanel",
+                    "component": "MacroList"
+                  },
+                  "title": "MacroList"
+                },
+                {
+                  "i": "flx-msj6ags0-vrw8uj",
+                  "x": 4,
+                  "y": 258,
+                  "w": 8,
+                  "h": 7,
+                  "widget": {
+                    "type": "builtinPanel",
+                    "component": "TemperatureChart"
+                  },
+                  "title": "TemperatureChart"
+                },
+                {
+                  "i": "flx-msj6ags0-sj08v0",
+                  "x": 0,
+                  "y": 267,
+                  "w": 8,
+                  "h": 7,
+                  "widget": {
+                    "type": "builtinPanel",
+                    "component": "JobLayerChart"
+                  },
+                  "title": "JobLayerChart"
+                },
+                {
+                  "i": "flx-msj6ags0-y42r9q",
+                  "x": 0,
+                  "y": 274,
+                  "w": 6,
+                  "h": 8,
+                  "widget": {
+                    "type": "builtinPanel",
+                    "component": "EventList"
+                  },
+                  "title": "EventList"
+                },
+                {
+                  "i": "flx-msj6ags0-zyep7c",
+                  "x": 6,
+                  "y": 274,
+                  "w": 6,
+                  "h": 8,
+                  "widget": {
+                    "type": "builtinPanel",
+                    "component": "JobFileList"
+                  },
+                  "title": "JobFileList"
+                },
+                {
+                  "i": "flx-msj6ags0-9hf0ny",
+                  "x": 0,
+                  "y": 282,
+                  "w": 6,
+                  "h": 8,
+                  "widget": {
+                    "type": "builtinPanel",
+                    "component": "FileList"
+                  },
+                  "title": "FileList"
+                }
+              ],
+              "legacyPaths": [
+                "/Plugins/FlexibleLayouts/p/flx-msj6ags0-3uus2h"
+              ]
+            },
+            "/Plugins/FlexibleLayouts/p/files": {
+              "kind": "custom",
+              "grid": {
+                "cols": 12,
+                "rowHeight": 30
+              },
+              "items": [
+                {
+                  "i": "flx-mu49ms98-a63gvv",
+                  "x": 0,
+                  "y": 0,
+                  "w": 12,
+                  "h": 18,
+                  "widget": {
+                    "type": "builtinPanel",
+                    "component": "FileList"
+                  }
+                }
+              ],
+              "title": "Files",
+              "icon": "mdi-view-dashboard-outline",
+              "category": "control",
+              "legacyPaths": [
+                "/Plugins/FlexibleLayouts/p/flx-mu49mhjp-29viej"
+              ]
+            }
+          },
+          "nav": {
+            "order": [
+              "/Plugins/FlexibleLayouts/p/all-widgets"
+            ],
+            "hidden": []
+          },
+          "dependencies": [],
+          "header": {
+            "items": [
+              {
+                "i": "flx-mrdk98ug-50ynqa",
+                "x": 30.340807174887892,
+                "y": 15,
+                "w": 36,
+                "h": 70,
+                "widget": {
+                  "type": "codeInput"
+                }
+              },
+              {
+                "i": "flx-mrdk98ug-31e0by",
+                "x": 80.00995024875623,
+                "y": 15,
+                "w": 7,
+                "h": 70,
+                "widget": {
+                  "type": "editModeToggle"
+                }
+              },
+              {
+                "i": "flx-mrdk98ug-0p5lc7",
+                "x": 87.08125429169257,
+                "y": 15,
+                "w": 12.918745708307421,
+                "h": 70,
+                "widget": {
+                  "type": "uploadButton"
+                }
+              }
+            ]
+          },
+          "migratedGlobalHides": true
+        }
+      },
+      "activeProfile": "default",
+      "firmwareChanges": {
+        "enabled": true,
+        "editorWarnings": true,
+        "baseline": "3.7.0",
+        "acknowledged": [
+          "m586-t-tls-listener",
+          "m140-h-colon-list"
+        ],
+        "lastScan": {
+          "from": "3.7.0-rc.2",
+          "to": "3.7.0",
+          "at": "2026-10-24T12:59:56.653Z",
+          "occurrences": 0,
+          "files": 0,
+          "events": 0
+        },
+        "notifiedKey": "[REDACTED]"
+      }
+    },
+    "gCodePostProcessor": {
+      "key": {
+        "recipes": [],
+        "activeId": null
+      },
+      "recipes": {
+        "recipes": [
+          {
+            "id": "yart7wpn497w",
+            "name": "New recipe",
+            "steps": [],
+            "version": 1,
+            "scriptsTrusted": false
+          }
+        ],
+        "activeId": "yart7wpn497w"
+      },
+      "settings": {
+        "preflightGate": false
+      }
+    }
+  },
+  "showStatusPanel": true,
+  "behaviour": {
+    "switchToJobOnPrintStart": true,
+    "numericInputs": false,
+    "lockableSliders": "mobile",
+    "autoScrollMode": "viewerPages",
+    "scrollPanelIntoView": true
+  },
+  "locale": "en",
+  "darkTheme": true,
+  "themeName": null,
+  "useBinaryPrefix": true,
+  "displayUnits": "mm",
+  "decimalPlaces": 1,
+  "disableAutoComplete": false,
+  "dashboardMode": "Default",
+  "useCustomLayout": true,
+  "activeLayoutId": "flexible-layouts",
+  "layoutUserSet": true,
+  "iconMenu": false,
+  "enablePanelEditing": true,
+  "largeButtons": true,
+  "showEmergencyStop": true,
+  "hiddenMenuItems": [],
+  "settingsStorageLocal": false,
+  "settingsSaveDelay": 500,
+  "cacheStorageLocal": true,
+  "cacheSaveDelay": 1000,
+  "notifications": {
+    "errorsPersistent": true,
+    "timeout": 5000
+  },
+  "editor": {
+    "useMonaco": true,
+    "fontSize": 14,
+    "tabSize": 4,
+    "wordWrap": "off",
+    "minimap": true,
+    "lineNumbers": true,
+    "renderWhitespace": false,
+    "quickSuggestions": true,
+    "suggestOnTriggerCharacters": true,
+    "parameterHints": true,
+    "hover": true,
+    "inlineSuggest": true,
+    "bracketPairColorization": true,
+    "formatOnPaste": true,
+    "formatOnType": true,
+    "largeFileOptimizations": false,
+    "replaceTabsOnSave": true,
+    "replaceTabsSize": 4,
+    "configResetPrompt": "onTabClose"
+  },
+  "webcam": {
+    "enabled": false,
+    "url": "",
+    "updateInterval": 5000,
+    "liveUrl": "",
+    "useFix": false,
+    "embedded": false,
+    "rotation": 0,
+    "flip": "none"
+  },
+  "maxRetries": 2,
+  "retryDelay": 200,
+  "updateInterval": 250,
+  "fileTransferRetryThreshold": 358400,
+  "crcUploads": true,
+  "ignoreFileTimestamps": false,
+  "pingInterval": 2000,
+  "updateDelay": 0,
+  "checkVersions": false,
+  "temperatures": {
+    "tool": {
+      "active": [
+        250,
+        235,
+        220,
+        205,
+        195,
+        160,
+        120,
+        100,
+        0
+      ],
+      "standby": [
+        210,
+        180,
+        160,
+        140,
+        0
+      ]
+    },
+    "bed": {
+      "active": [
+        110,
+        100,
+        90,
+        70,
+        65,
+        60,
+        0
+      ],
+      "standby": [
+        40,
+        30,
+        0
+      ]
+    },
+    "chamber": [
+      90,
+      80,
+      70,
+      60,
+      50,
+      40,
+      0
+    ]
+  },
+  "spindleRPM": [
+    10000,
+    75000,
+    5000,
+    2500,
+    1000,
+    0
+  ],
+  "componentSettings": {
+    "MessageBoxDialog": {
+      "schemaVersion": 1,
+      "data": {
+        "moveSteps": {
+          "X": [
+            300,
+            200,
+            100,
+            50,
+            10,
+            1,
+            0.1
+          ],
+          "Y": [
+            300,
+            200,
+            100,
+            50,
+            10,
+            1,
+            0.1
+          ],
+          "Z": [
+            200,
+            150,
+            50,
+            25,
+            5,
+            0.5,
+            0.05
+          ],
+          "default": [
+            300,
+            200,
+            100,
+            50,
+            10,
+            1,
+            0.1
+          ]
+        }
+      }
+    },
+    "/Plugins::StatusPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedAxes": null,
+        "displayedExtruders": null,
+        "displayedProbes": null,
+        "displayedFanRPM": null,
+        "displayedSpeeds": [
+          "requested",
+          "top"
+        ],
+        "displayedSensors": [
+          "fanRPM"
+        ],
+        "positionDisplay": "toggle",
+        "showAxisUnits": true,
+        "extruderDisplay": "toggle",
+        "showExtruderUnits": true,
+        "virtualEPos": false,
+        "machineModes": []
+      }
+    },
+    "/Plugins::ToolsPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "groupTools": true,
+        "groupByExtruders": true,
+        "groupByHeaters": true,
+        "groupByOffsets": true,
+        "groupBySpindle": true,
+        "singleBedControl": false,
+        "singleChamberControl": false,
+        "showActiveTemperatures": true,
+        "showStandbyTemperatures": true,
+        "showToolNumber": true,
+        "showFilamentControls": true,
+        "promptDuringFilamentChange": true,
+        "showExtraOnTools": false,
+        "displayedExtraOnTools": null,
+        "displayedExtraSensors": null,
+        "displayedTools": null,
+        "toolChangeMacros": [
+          "free",
+          "pre",
+          "post"
+        ],
+        "displayedBeds": null,
+        "displayedChambers": null,
+        "showTurnEverythingOff": true
+      }
+    },
+    "/Plugins::TemperatureChart": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedHeaters": null,
+        "displayedExtraSensors": [],
+        "customChartData": [],
+        "customChartRightAxis": {
+          "min": 0,
+          "max": 100
+        }
+      }
+    },
+    "/::StatusPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedAxes": null,
+        "displayedExtruders": null,
+        "displayedProbes": null,
+        "displayedFanRPM": null,
+        "displayedSpeeds": [
+          "requested",
+          "top"
+        ],
+        "displayedSensors": [
+          "fanRPM"
+        ],
+        "positionDisplay": "toggle",
+        "showAxisUnits": true,
+        "extruderDisplay": "toggle",
+        "showExtruderUnits": true,
+        "virtualEPos": false,
+        "machineModes": []
+      }
+    },
+    "/::ToolsPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "groupTools": true,
+        "groupByExtruders": true,
+        "groupByHeaters": true,
+        "groupByOffsets": true,
+        "groupBySpindle": true,
+        "singleBedControl": false,
+        "singleChamberControl": false,
+        "showActiveTemperatures": true,
+        "showStandbyTemperatures": true,
+        "showToolNumber": true,
+        "showFilamentControls": true,
+        "promptDuringFilamentChange": true,
+        "showExtraOnTools": false,
+        "displayedExtraOnTools": null,
+        "displayedExtraSensors": null,
+        "displayedTools": null,
+        "toolChangeMacros": [
+          "free",
+          "pre",
+          "post"
+        ],
+        "displayedBeds": null,
+        "displayedChambers": null,
+        "showTurnEverythingOff": true
+      }
+    },
+    "/::TemperatureChart": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedHeaters": null,
+        "displayedExtraSensors": [],
+        "customChartData": [],
+        "customChartRightAxis": {
+          "min": 0,
+          "max": 100
+        }
+      }
+    },
+    "/::MovementPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedAxes": null,
+        "showHomeAllButton": true,
+        "showAxisHomeButtons": true,
+        "moveFeedrate": 6000,
+        "compensationItems": [
+          "runBed",
+          "runMesh",
+          "editMesh",
+          "loadMesh",
+          "disableMeshCompensation"
+        ],
+        "moveSteps": {
+          "X": [
+            300,
+            200,
+            100,
+            50,
+            10,
+            1,
+            0.1
+          ],
+          "Y": [
+            300,
+            200,
+            100,
+            50,
+            10,
+            1,
+            0.1
+          ],
+          "Z": [
+            200,
+            150,
+            50,
+            25,
+            5,
+            0.5,
+            0.05
+          ],
+          "default": [
+            300,
+            200,
+            100,
+            50,
+            10,
+            1,
+            0.1
+          ]
+        }
+      }
+    },
+    "/::ExtrudePanel": {
+      "schemaVersion": 1,
+      "data": {
+        "showMixingControls": true,
+        "extruderAmounts": [
+          100,
+          50,
+          20,
+          10,
+          5,
+          1
+        ],
+        "extruderFeedrates": [
+          50,
+          10,
+          5,
+          2,
+          1
+        ]
+      }
+    },
+    "/::FanPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedFans": null,
+        "stepWidth": 5,
+        "numericInput": false,
+        "enableLock": false
+      }
+    },
+    "/::MacroList": {
+      "schemaVersion": 1,
+      "data": {
+        "showDirectories": true,
+        "startDirectory": "",
+        "includeFilter": "",
+        "excludeFilter": ""
+      }
+    },
+    "/Job/Status::StatusPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedAxes": null,
+        "displayedExtruders": null,
+        "displayedProbes": null,
+        "displayedFanRPM": null,
+        "displayedSpeeds": [
+          "requested",
+          "top"
+        ],
+        "displayedSensors": [
+          "fanRPM"
+        ],
+        "positionDisplay": "toggle",
+        "showAxisUnits": true,
+        "extruderDisplay": "toggle",
+        "showExtruderUnits": true,
+        "virtualEPos": false,
+        "machineModes": []
+      }
+    },
+    "/Job/Status::ToolsPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "groupTools": true,
+        "groupByExtruders": true,
+        "groupByHeaters": true,
+        "groupByOffsets": true,
+        "groupBySpindle": true,
+        "singleBedControl": false,
+        "singleChamberControl": false,
+        "showActiveTemperatures": true,
+        "showStandbyTemperatures": true,
+        "showToolNumber": true,
+        "showFilamentControls": true,
+        "promptDuringFilamentChange": true,
+        "showTurnEverythingOff": true,
+        "showExtraOnTools": false,
+        "displayedExtraOnTools": null,
+        "displayedExtraSensors": null,
+        "displayedTools": null,
+        "toolChangeMacros": [
+          "free",
+          "pre",
+          "post"
+        ],
+        "displayedBeds": null,
+        "displayedChambers": null
+      }
+    },
+    "/Job/Status::TemperatureChart": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedHeaters": null,
+        "displayedExtraSensors": [],
+        "customChartData": [],
+        "customChartRightAxis": {
+          "min": 0,
+          "max": 100
+        }
+      }
+    },
+    "/Job/Status::BabystepPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "babystepAmount": 0.05,
+        "babystepAxes": [
+          "Z"
+        ]
+      }
+    },
+    "/Job/Status::JobInfoPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedLines": [
+          "height",
+          "layerHeight",
+          "filament",
+          "generatedBy"
+        ]
+      }
+    },
+    "jobViewPanel::layerChart": {
+      "schemaVersion": 1,
+      "data": {
+        "hideFirstLayer": false,
+        "showAllLayers": false,
+        "lastLayerCount": 30
+      }
+    },
+    "jobViewPanel::preview": {
+      "schemaVersion": 1,
+      "data": {
+        "showProgressOverlay": true
+      }
+    },
+    "/Job/Status::JobTimesPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "estimationLines": [
+          "filament",
+          "file",
+          "slicer",
+          "toPause",
+          "simulation"
+        ],
+        "dataLines": [
+          "warmUpDuration",
+          "currentLayerTime",
+          "lastLayerTime",
+          "jobDuration"
+        ]
+      }
+    },
+    "/Job/Status::SpeedFactorPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "upperLimit": 150,
+        "stepWidth": 5,
+        "numericInput": false,
+        "enableLock": false
+      }
+    },
+    "/Job/Status::FansPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedFans": null,
+        "stepWidth": 5,
+        "numericInput": false,
+        "enableLock": false
+      }
+    },
+    "/Job/Status::ExtrusionFactorsPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedExtruders": null,
+        "stepWidth": 1,
+        "numericInput": false,
+        "showResetLink": true,
+        "showCurrentToolOnly": false,
+        "enableLock": false
+      }
+    },
+    "/Settings/flexibleLayouts::StatusPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedAxes": null,
+        "displayedExtruders": null,
+        "displayedProbes": null,
+        "displayedFanRPM": null,
+        "displayedSpeeds": [
+          "requested",
+          "top"
+        ],
+        "displayedSensors": [
+          "fanRPM"
+        ],
+        "positionDisplay": "toggle",
+        "showAxisUnits": true,
+        "extruderDisplay": "toggle",
+        "showExtruderUnits": true,
+        "virtualEPos": false,
+        "machineModes": []
+      }
+    },
+    "/Settings/flexibleLayouts::ToolsPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "groupTools": true,
+        "groupByExtruders": true,
+        "groupByHeaters": true,
+        "groupByOffsets": true,
+        "groupBySpindle": true,
+        "singleBedControl": false,
+        "singleChamberControl": false,
+        "showActiveTemperatures": true,
+        "showStandbyTemperatures": true,
+        "showToolNumber": true,
+        "showFilamentControls": true,
+        "promptDuringFilamentChange": true,
+        "showExtraOnTools": false,
+        "displayedExtraOnTools": null,
+        "displayedExtraSensors": null,
+        "displayedTools": null,
+        "toolChangeMacros": [
+          "free",
+          "pre",
+          "post"
+        ],
+        "displayedBeds": null,
+        "displayedChambers": null,
+        "showTurnEverythingOff": true
+      }
+    },
+    "/Settings/flexibleLayouts::TemperatureChart": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedHeaters": null,
+        "displayedExtraSensors": [],
+        "customChartData": [],
+        "customChartRightAxis": {
+          "min": 0,
+          "max": 100
+        }
+      }
+    },
+    "/Settings/Infrastructure::StatusPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedAxes": null,
+        "displayedExtruders": null,
+        "displayedProbes": null,
+        "displayedFanRPM": null,
+        "displayedSpeeds": [
+          "requested",
+          "top"
+        ],
+        "displayedSensors": [
+          "fanRPM"
+        ],
+        "positionDisplay": "toggle",
+        "showAxisUnits": true,
+        "extruderDisplay": "toggle",
+        "showExtruderUnits": true,
+        "virtualEPos": false,
+        "machineModes": []
+      }
+    },
+    "/Settings/Infrastructure::ToolsPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "groupTools": true,
+        "groupByExtruders": true,
+        "groupByHeaters": true,
+        "groupByOffsets": true,
+        "groupBySpindle": true,
+        "singleBedControl": false,
+        "singleChamberControl": false,
+        "showActiveTemperatures": true,
+        "showStandbyTemperatures": true,
+        "showToolNumber": true,
+        "showFilamentControls": true,
+        "promptDuringFilamentChange": true,
+        "showTurnEverythingOff": true,
+        "showExtraOnTools": false,
+        "displayedExtraOnTools": null,
+        "displayedExtraSensors": null,
+        "displayedTools": null,
+        "toolChangeMacros": [
+          "free",
+          "pre",
+          "post"
+        ],
+        "displayedBeds": null,
+        "displayedChambers": null
+      }
+    },
+    "/Settings/Infrastructure::TemperatureChart": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedHeaters": null,
+        "displayedExtraSensors": [],
+        "customChartData": [],
+        "customChartRightAxis": {
+          "min": 0,
+          "max": 100
+        }
+      }
+    },
+    "/Explorer::StatusPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedAxes": null,
+        "displayedExtruders": null,
+        "displayedProbes": null,
+        "displayedFanRPM": null,
+        "displayedSpeeds": [
+          "requested",
+          "top"
+        ],
+        "displayedSensors": [
+          "fanRPM"
+        ],
+        "positionDisplay": "toggle",
+        "showAxisUnits": true,
+        "extruderDisplay": "toggle",
+        "showExtruderUnits": true,
+        "virtualEPos": false,
+        "machineModes": []
+      }
+    },
+    "/Explorer::ToolsPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "groupTools": true,
+        "groupByExtruders": true,
+        "groupByHeaters": true,
+        "groupByOffsets": true,
+        "groupBySpindle": true,
+        "singleBedControl": false,
+        "singleChamberControl": false,
+        "showActiveTemperatures": true,
+        "showStandbyTemperatures": true,
+        "showToolNumber": true,
+        "showFilamentControls": true,
+        "promptDuringFilamentChange": true,
+        "showTurnEverythingOff": true,
+        "showExtraOnTools": false,
+        "displayedExtraOnTools": null,
+        "displayedExtraSensors": null,
+        "displayedTools": null,
+        "toolChangeMacros": [
+          "free",
+          "pre",
+          "post"
+        ],
+        "displayedBeds": null,
+        "displayedChambers": null
+      }
+    },
+    "/Explorer::TemperatureChart": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedHeaters": null,
+        "displayedExtraSensors": [],
+        "customChartData": [],
+        "customChartRightAxis": {
+          "min": 0,
+          "max": 100
+        }
+      }
+    },
+    "/Explorer::FileList": {
+      "schemaVersion": 1,
+      "data": {
+        "viewMode": "auto"
+      }
+    },
+    "/Console::EventList": {
+      "schemaVersion": 1,
+      "data": {
+        "sortNewestFirst": true
+      }
+    },
+    "/Explorer/sys::StatusPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedAxes": null,
+        "displayedExtruders": null,
+        "displayedProbes": null,
+        "displayedFanRPM": null,
+        "displayedSpeeds": [
+          "requested",
+          "top"
+        ],
+        "displayedSensors": [
+          "fanRPM"
+        ],
+        "positionDisplay": "toggle",
+        "showAxisUnits": true,
+        "extruderDisplay": "toggle",
+        "showExtruderUnits": true,
+        "virtualEPos": false,
+        "machineModes": []
+      }
+    },
+    "/Explorer/sys::ToolsPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "groupTools": true,
+        "groupByExtruders": true,
+        "groupByHeaters": true,
+        "groupByOffsets": true,
+        "groupBySpindle": true,
+        "singleBedControl": false,
+        "singleChamberControl": false,
+        "showActiveTemperatures": true,
+        "showStandbyTemperatures": true,
+        "showToolNumber": true,
+        "showFilamentControls": true,
+        "promptDuringFilamentChange": true,
+        "showExtraOnTools": false,
+        "displayedExtraOnTools": null,
+        "displayedExtraSensors": null,
+        "displayedTools": null,
+        "toolChangeMacros": [
+          "free",
+          "pre",
+          "post"
+        ],
+        "displayedBeds": null,
+        "displayedChambers": null,
+        "showTurnEverythingOff": true
+      }
+    },
+    "/Explorer/sys::TemperatureChart": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedHeaters": null,
+        "displayedExtraSensors": [],
+        "customChartData": [],
+        "customChartRightAxis": {
+          "min": 0,
+          "max": 100
+        }
+      }
+    },
+    "/Explorer/sys::FileList": {
+      "schemaVersion": 1,
+      "data": {
+        "viewMode": "auto"
+      }
+    },
+    "/Explorer/edit/sys/config.g::StatusPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedAxes": null,
+        "displayedExtruders": null,
+        "displayedProbes": null,
+        "displayedFanRPM": null,
+        "displayedSpeeds": [
+          "requested",
+          "top"
+        ],
+        "displayedSensors": [
+          "fanRPM"
+        ],
+        "positionDisplay": "toggle",
+        "showAxisUnits": true,
+        "extruderDisplay": "toggle",
+        "showExtruderUnits": true,
+        "virtualEPos": false,
+        "machineModes": []
+      }
+    },
+    "/Explorer/edit/sys/config.g::ToolsPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "groupTools": true,
+        "groupByExtruders": true,
+        "groupByHeaters": true,
+        "groupByOffsets": true,
+        "groupBySpindle": true,
+        "singleBedControl": false,
+        "singleChamberControl": false,
+        "showActiveTemperatures": true,
+        "showStandbyTemperatures": true,
+        "showToolNumber": true,
+        "showFilamentControls": true,
+        "promptDuringFilamentChange": true,
+        "showTurnEverythingOff": true,
+        "showExtraOnTools": false,
+        "displayedExtraOnTools": null,
+        "displayedExtraSensors": null,
+        "displayedTools": null,
+        "toolChangeMacros": [
+          "free",
+          "pre",
+          "post"
+        ],
+        "displayedBeds": null,
+        "displayedChambers": null
+      }
+    },
+    "/Explorer/edit/sys/config.g::TemperatureChart": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedHeaters": null,
+        "displayedExtraSensors": [],
+        "customChartData": [],
+        "customChartRightAxis": {
+          "min": 0,
+          "max": 100
+        }
+      }
+    },
+    "/Explorer/edit/sys/config.g::FileList": {
+      "schemaVersion": 1,
+      "data": {
+        "viewMode": "auto"
+      }
+    },
+    "/Plugins/CalibrationWizard::StatusPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedAxes": null,
+        "displayedExtruders": null,
+        "displayedProbes": null,
+        "displayedFanRPM": null,
+        "displayedSpeeds": [
+          "requested",
+          "top"
+        ],
+        "displayedSensors": [
+          "fanRPM"
+        ],
+        "positionDisplay": "toggle",
+        "showAxisUnits": true,
+        "extruderDisplay": "toggle",
+        "showExtruderUnits": true,
+        "virtualEPos": false,
+        "machineModes": []
+      }
+    },
+    "/Plugins/CalibrationWizard::ToolsPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "groupTools": true,
+        "groupByExtruders": true,
+        "groupByHeaters": true,
+        "groupByOffsets": true,
+        "groupBySpindle": true,
+        "singleBedControl": false,
+        "singleChamberControl": false,
+        "showActiveTemperatures": true,
+        "showStandbyTemperatures": true,
+        "showToolNumber": true,
+        "showFilamentControls": true,
+        "promptDuringFilamentChange": true,
+        "showTurnEverythingOff": true,
+        "showExtraOnTools": false,
+        "displayedExtraOnTools": null,
+        "displayedExtraSensors": null,
+        "displayedTools": null,
+        "toolChangeMacros": [
+          "free",
+          "pre",
+          "post"
+        ],
+        "displayedBeds": null,
+        "displayedChambers": null
+      }
+    },
+    "/Plugins/CalibrationWizard::TemperatureChart": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedHeaters": null,
+        "displayedExtraSensors": [],
+        "customChartData": [],
+        "customChartRightAxis": {
+          "min": 0,
+          "max": 100
+        }
+      }
+    },
+    "/Plugins/GCodePostProcessor::StatusPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedAxes": null,
+        "displayedExtruders": null,
+        "displayedProbes": null,
+        "displayedFanRPM": null,
+        "displayedSpeeds": [
+          "requested",
+          "top"
+        ],
+        "displayedSensors": [
+          "fanRPM"
+        ],
+        "positionDisplay": "toggle",
+        "showAxisUnits": true,
+        "extruderDisplay": "toggle",
+        "showExtruderUnits": true,
+        "virtualEPos": false,
+        "machineModes": []
+      }
+    },
+    "/Plugins/GCodePostProcessor::ToolsPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "groupTools": true,
+        "groupByExtruders": true,
+        "groupByHeaters": true,
+        "groupByOffsets": true,
+        "groupBySpindle": true,
+        "singleBedControl": false,
+        "singleChamberControl": false,
+        "showActiveTemperatures": true,
+        "showStandbyTemperatures": true,
+        "showToolNumber": true,
+        "showFilamentControls": true,
+        "promptDuringFilamentChange": true,
+        "showTurnEverythingOff": true,
+        "showExtraOnTools": false,
+        "displayedExtraOnTools": null,
+        "displayedExtraSensors": null,
+        "displayedTools": null,
+        "toolChangeMacros": [
+          "free",
+          "pre",
+          "post"
+        ],
+        "displayedBeds": null,
+        "displayedChambers": null
+      }
+    },
+    "/Plugins/GCodePostProcessor::TemperatureChart": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedHeaters": null,
+        "displayedExtraSensors": [],
+        "customChartData": [],
+        "customChartRightAxis": {
+          "min": 0,
+          "max": 100
+        }
+      }
+    },
+    "/Plugins/ObjectModel::StatusPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedAxes": null,
+        "displayedExtruders": null,
+        "displayedProbes": null,
+        "displayedFanRPM": null,
+        "displayedSpeeds": [
+          "requested",
+          "top"
+        ],
+        "displayedSensors": [
+          "fanRPM"
+        ],
+        "positionDisplay": "toggle",
+        "showAxisUnits": true,
+        "extruderDisplay": "toggle",
+        "showExtruderUnits": true,
+        "virtualEPos": false,
+        "machineModes": []
+      }
+    },
+    "/Plugins/ObjectModel::ToolsPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "groupTools": true,
+        "groupByExtruders": true,
+        "groupByHeaters": true,
+        "groupByOffsets": true,
+        "groupBySpindle": true,
+        "singleBedControl": false,
+        "singleChamberControl": false,
+        "showActiveTemperatures": true,
+        "showStandbyTemperatures": true,
+        "showToolNumber": true,
+        "showFilamentControls": true,
+        "promptDuringFilamentChange": true,
+        "showExtraOnTools": false,
+        "displayedExtraOnTools": null,
+        "displayedExtraSensors": null,
+        "displayedTools": null,
+        "toolChangeMacros": [
+          "free",
+          "pre",
+          "post"
+        ],
+        "displayedBeds": null,
+        "displayedChambers": null,
+        "showTurnEverythingOff": true
+      }
+    },
+    "/Plugins/ObjectModel::TemperatureChart": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedHeaters": null,
+        "displayedExtraSensors": [],
+        "customChartData": [],
+        "customChartRightAxis": {
+          "min": 0,
+          "max": 100
+        }
+      }
+    },
+    "/Plugins/HeightMap::StatusPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedAxes": null,
+        "displayedExtruders": null,
+        "displayedProbes": null,
+        "displayedFanRPM": null,
+        "displayedSpeeds": [
+          "requested",
+          "top"
+        ],
+        "displayedSensors": [
+          "fanRPM"
+        ],
+        "positionDisplay": "toggle",
+        "showAxisUnits": true,
+        "extruderDisplay": "toggle",
+        "showExtruderUnits": true,
+        "virtualEPos": false,
+        "machineModes": []
+      }
+    },
+    "/Plugins/HeightMap::ToolsPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "groupTools": true,
+        "groupByExtruders": true,
+        "groupByHeaters": true,
+        "groupByOffsets": true,
+        "groupBySpindle": true,
+        "singleBedControl": false,
+        "singleChamberControl": false,
+        "showActiveTemperatures": true,
+        "showStandbyTemperatures": true,
+        "showToolNumber": true,
+        "showFilamentControls": true,
+        "promptDuringFilamentChange": true,
+        "showExtraOnTools": false,
+        "displayedExtraOnTools": null,
+        "displayedExtraSensors": null,
+        "displayedTools": null,
+        "toolChangeMacros": [
+          "free",
+          "pre",
+          "post"
+        ],
+        "displayedBeds": null,
+        "displayedChambers": null
+      }
+    },
+    "/Plugins/HeightMap::TemperatureChart": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedHeaters": null,
+        "displayedExtraSensors": []
+      }
+    },
+    "/Settings::StatusPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedAxes": null,
+        "displayedExtruders": null,
+        "displayedProbes": null,
+        "displayedFanRPM": null,
+        "displayedSpeeds": [
+          "requested",
+          "top"
+        ],
+        "displayedSensors": [
+          "fanRPM"
+        ],
+        "positionDisplay": "toggle",
+        "showAxisUnits": true,
+        "extruderDisplay": "toggle",
+        "showExtruderUnits": true,
+        "virtualEPos": false,
+        "machineModes": []
+      }
+    },
+    "/Settings::ToolsPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "groupTools": true,
+        "groupByExtruders": true,
+        "groupByHeaters": true,
+        "groupByOffsets": true,
+        "groupBySpindle": true,
+        "singleBedControl": false,
+        "singleChamberControl": false,
+        "showActiveTemperatures": true,
+        "showStandbyTemperatures": true,
+        "showToolNumber": true,
+        "showFilamentControls": true,
+        "promptDuringFilamentChange": true,
+        "showExtraOnTools": false,
+        "displayedExtraOnTools": null,
+        "displayedExtraSensors": null,
+        "displayedTools": null,
+        "toolChangeMacros": [
+          "free",
+          "pre",
+          "post"
+        ],
+        "displayedBeds": null,
+        "displayedChambers": null
+      }
+    },
+    "/Settings::TemperatureChart": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedHeaters": null,
+        "displayedExtraSensors": []
+      }
+    },
+    "/Jobs::StatusPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedAxes": null,
+        "displayedExtruders": null,
+        "displayedProbes": null,
+        "displayedFanRPM": null,
+        "displayedSpeeds": [
+          "requested",
+          "top"
+        ],
+        "displayedSensors": [
+          "fanRPM"
+        ],
+        "positionDisplay": "toggle",
+        "showAxisUnits": true,
+        "extruderDisplay": "toggle",
+        "showExtruderUnits": true,
+        "virtualEPos": false,
+        "machineModes": []
+      }
+    },
+    "/Jobs::ToolsPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "groupTools": true,
+        "groupByExtruders": true,
+        "groupByHeaters": true,
+        "groupByOffsets": true,
+        "groupBySpindle": true,
+        "singleBedControl": false,
+        "singleChamberControl": false,
+        "showActiveTemperatures": true,
+        "showStandbyTemperatures": true,
+        "showToolNumber": true,
+        "showFilamentControls": true,
+        "promptDuringFilamentChange": true,
+        "showExtraOnTools": false,
+        "displayedExtraOnTools": null,
+        "displayedExtraSensors": null,
+        "displayedTools": null,
+        "toolChangeMacros": [
+          "free",
+          "pre",
+          "post"
+        ],
+        "displayedBeds": null,
+        "displayedChambers": null
+      }
+    },
+    "/Jobs::TemperatureChart": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedHeaters": null,
+        "displayedExtraSensors": []
+      }
+    },
+    "/Jobs::FileList": {
+      "schemaVersion": 1,
+      "data": {
+        "viewMode": "auto"
+      }
+    },
+    "/Plugins/GCodeViewer::StatusPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedAxes": null,
+        "displayedExtruders": null,
+        "displayedProbes": null,
+        "displayedFanRPM": null,
+        "displayedSpeeds": [
+          "requested",
+          "top"
+        ],
+        "displayedSensors": [
+          "fanRPM"
+        ],
+        "positionDisplay": "toggle",
+        "showAxisUnits": true,
+        "extruderDisplay": "toggle",
+        "showExtruderUnits": true,
+        "virtualEPos": false,
+        "machineModes": []
+      }
+    },
+    "/Plugins/GCodeViewer::ToolsPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "groupTools": true,
+        "groupByExtruders": true,
+        "groupByHeaters": true,
+        "groupByOffsets": true,
+        "groupBySpindle": true,
+        "singleBedControl": false,
+        "singleChamberControl": false,
+        "showActiveTemperatures": true,
+        "showStandbyTemperatures": true,
+        "showToolNumber": true,
+        "showFilamentControls": true,
+        "promptDuringFilamentChange": true,
+        "showExtraOnTools": false,
+        "displayedExtraOnTools": null,
+        "displayedExtraSensors": null,
+        "displayedTools": null,
+        "toolChangeMacros": [
+          "free",
+          "pre",
+          "post"
+        ],
+        "displayedBeds": null,
+        "displayedChambers": null
+      }
+    },
+    "/Plugins/GCodeViewer::TemperatureChart": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedHeaters": null,
+        "displayedExtraSensors": []
+      }
+    },
+    "/Plugins/ResonanceLab::StatusPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedAxes": null,
+        "displayedExtruders": null,
+        "displayedProbes": null,
+        "displayedFanRPM": null,
+        "displayedSpeeds": [
+          "requested",
+          "top"
+        ],
+        "displayedSensors": [
+          "fanRPM"
+        ],
+        "positionDisplay": "toggle",
+        "showAxisUnits": true,
+        "extruderDisplay": "toggle",
+        "showExtruderUnits": true,
+        "virtualEPos": false,
+        "machineModes": []
+      }
+    },
+    "/Plugins/ResonanceLab::ToolsPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "groupTools": true,
+        "groupByExtruders": true,
+        "groupByHeaters": true,
+        "groupByOffsets": true,
+        "groupBySpindle": true,
+        "singleBedControl": false,
+        "singleChamberControl": false,
+        "showActiveTemperatures": true,
+        "showStandbyTemperatures": true,
+        "showToolNumber": true,
+        "showFilamentControls": true,
+        "promptDuringFilamentChange": true,
+        "showExtraOnTools": false,
+        "displayedExtraOnTools": null,
+        "displayedExtraSensors": null,
+        "displayedTools": null,
+        "toolChangeMacros": [
+          "free",
+          "pre",
+          "post"
+        ],
+        "displayedBeds": null,
+        "displayedChambers": null
+      }
+    },
+    "/Plugins/ResonanceLab::TemperatureChart": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedHeaters": null,
+        "displayedExtraSensors": []
+      }
+    },
+    "/Explorer/edit/gcodes/Voron_Design_Cube_v7_0.6n_0.2mm_PLA_V2_300_44m.gcode::FileList": {
+      "schemaVersion": 1,
+      "data": {
+        "viewMode": "auto"
+      }
+    },
+    "/Settings/Boards::StatusPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedAxes": null,
+        "displayedExtruders": null,
+        "displayedProbes": null,
+        "displayedFanRPM": null,
+        "displayedSpeeds": [
+          "requested",
+          "top"
+        ],
+        "displayedSensors": [
+          "fanRPM"
+        ],
+        "positionDisplay": "toggle",
+        "showAxisUnits": true,
+        "extruderDisplay": "toggle",
+        "showExtruderUnits": true,
+        "virtualEPos": false,
+        "machineModes": []
+      }
+    },
+    "/Settings/Boards::ToolsPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "groupTools": true,
+        "groupByExtruders": true,
+        "groupByHeaters": true,
+        "groupByOffsets": true,
+        "groupBySpindle": true,
+        "singleBedControl": false,
+        "singleChamberControl": false,
+        "showActiveTemperatures": true,
+        "showStandbyTemperatures": true,
+        "showToolNumber": true,
+        "showFilamentControls": true,
+        "promptDuringFilamentChange": true,
+        "showExtraOnTools": false,
+        "displayedExtraOnTools": null,
+        "displayedExtraSensors": null,
+        "displayedTools": null,
+        "toolChangeMacros": [
+          "free",
+          "pre",
+          "post"
+        ],
+        "displayedBeds": null,
+        "displayedChambers": null
+      }
+    },
+    "/Settings/Boards::TemperatureChart": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedHeaters": null,
+        "displayedExtraSensors": []
+      }
+    },
+    "/Explorer/macros::FileList": {
+      "schemaVersion": 1,
+      "data": {
+        "viewMode": "auto"
+      }
+    },
+    "/Explorer/edit/gcodes/First_Layer_Patch-0.25mm_PLA_3m33s.gcode::FileList": {
+      "schemaVersion": 1,
+      "data": {
+        "viewMode": "auto"
+      }
+    },
+    "/Temperatures::TemperatureChart": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedHeaters": null,
+        "displayedExtraSensors": [],
+        "customChartData": [],
+        "customChartRightAxis": {
+          "min": 0,
+          "max": 100
+        }
+      }
+    },
+    "/Dashboard::MovementPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedAxes": null,
+        "showHomeAllButton": true,
+        "showAxisHomeButtons": true,
+        "moveFeedrate": 6000,
+        "moveSteps": {
+          "X": [
+            300,
+            200,
+            100,
+            50,
+            10,
+            1,
+            0.1
+          ],
+          "Y": [
+            300,
+            200,
+            100,
+            50,
+            10,
+            1,
+            0.1
+          ],
+          "Z": [
+            200,
+            150,
+            50,
+            25,
+            5,
+            0.5,
+            0.05
+          ],
+          "default": [
+            300,
+            200,
+            100,
+            50,
+            10,
+            1,
+            0.1
+          ]
+        },
+        "compensationItems": [
+          "runBed",
+          "runMesh",
+          "editMesh",
+          "loadMesh",
+          "disableMeshCompensation"
+        ]
+      }
+    },
+    "/Dashboard::ExtrudePanel": {
+      "schemaVersion": 1,
+      "data": {
+        "showMixingControls": true,
+        "extruderAmounts": [
+          100,
+          50,
+          20,
+          10,
+          5,
+          1
+        ],
+        "extruderFeedrates": [
+          50,
+          10,
+          5,
+          2,
+          1
+        ]
+      }
+    },
+    "/Dashboard::FanPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedFans": null,
+        "stepWidth": 5
+      }
+    },
+    "/Plugins/FlexibleLayouts/ConfigBackup::StatusPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedAxes": null,
+        "displayedExtruders": null,
+        "displayedProbes": null,
+        "displayedFanRPM": null,
+        "displayedSpeeds": [
+          "requested",
+          "top"
+        ],
+        "displayedSensors": [
+          "fanRPM"
+        ],
+        "positionDisplay": "toggle",
+        "showAxisUnits": true,
+        "extruderDisplay": "toggle",
+        "showExtruderUnits": true,
+        "virtualEPos": false,
+        "machineModes": []
+      }
+    },
+    "/Plugins/FlexibleLayouts/ConfigBackup::ToolsPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "groupTools": true,
+        "groupByExtruders": true,
+        "groupByHeaters": true,
+        "groupByOffsets": true,
+        "groupBySpindle": true,
+        "singleBedControl": false,
+        "singleChamberControl": false,
+        "showActiveTemperatures": true,
+        "showStandbyTemperatures": true,
+        "showToolNumber": true,
+        "showFilamentControls": true,
+        "promptDuringFilamentChange": true,
+        "showTurnEverythingOff": true,
+        "showExtraOnTools": false,
+        "displayedExtraOnTools": null,
+        "displayedExtraSensors": null,
+        "displayedTools": null,
+        "toolChangeMacros": [
+          "free",
+          "pre",
+          "post"
+        ],
+        "displayedBeds": null,
+        "displayedChambers": null
+      }
+    },
+    "/Plugins/FlexibleLayouts/ConfigBackup::TemperatureChart": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedHeaters": null,
+        "displayedExtraSensors": [],
+        "customChartData": [],
+        "customChartRightAxis": {
+          "min": 0,
+          "max": 100
+        }
+      }
+    },
+    "/Plugins/FlexibleLayouts/p/flx-msiuae78-1lemdc::flx-msiuae78-mi0rs0::FileList": {
+      "schemaVersion": 1,
+      "data": {
+        "viewMode": "auto"
+      }
+    },
+    "/Plugins/FlexibleLayouts/p/flx-msiuae78-1lemdc::flx-msiuae78-7qt7pw::FileList": {
+      "schemaVersion": 1,
+      "data": {
+        "viewMode": "auto"
+      }
+    },
+    "/Plugins/FlexibleLayouts/p/flx-msiuae78-1lemdc::flx-msiuae78-jjirku::EventList": {
+      "schemaVersion": 1,
+      "data": {
+        "sortNewestFirst": true
+      }
+    },
+    "/Plugins/FlexibleLayouts/p/flx-msiuae78-1lemdc::flx-msiuae78-quec11::TemperatureChart": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedHeaters": null,
+        "displayedExtraSensors": [],
+        "customChartData": [],
+        "customChartRightAxis": {
+          "min": 0,
+          "max": 100
+        }
+      }
+    },
+    "/Plugins/FlexibleLayouts/p/flx-msiuae78-1lemdc::flx-msiuae78-lmib0u::MacroList": {
+      "schemaVersion": 1,
+      "data": {
+        "showDirectories": true,
+        "startDirectory": "",
+        "includeFilter": "",
+        "excludeFilter": ""
+      }
+    },
+    "/Plugins/FlexibleLayouts/p/flx-msiuae78-1lemdc::flx-msiuae78-owcasb::JobTimesPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "estimationLines": [
+          "filament",
+          "file",
+          "slicer",
+          "toPause",
+          "simulation"
+        ],
+        "dataLines": [
+          "warmUpDuration",
+          "currentLayerTime",
+          "lastLayerTime",
+          "jobDuration"
+        ]
+      }
+    },
+    "/Plugins/FlexibleLayouts/p/flx-msiuae78-1lemdc::flx-msiuae78-b5bhmw::JobInfoPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedLines": [
+          "height",
+          "layerHeight",
+          "filament",
+          "generatedBy"
+        ]
+      }
+    },
+    "/Plugins/FlexibleLayouts/p/flx-msiuae78-1lemdc::flx-msiuae78-ixycql::ExtrusionFactorsPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedExtruders": null,
+        "stepWidth": 1,
+        "showResetLink": true,
+        "showCurrentToolOnly": false
+      }
+    },
+    "/Plugins/FlexibleLayouts/p/flx-msiuae78-1lemdc::flx-msiuae78-nkonaw::SpeedFactorPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "upperLimit": 150,
+        "stepWidth": 5
+      }
+    },
+    "/Plugins/FlexibleLayouts/p/flx-msiuae78-1lemdc::flx-msiuae78-iyousg::BabystepPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "babystepAmount": 0.05,
+        "babystepAxes": [
+          "Z"
+        ]
+      }
+    },
+    "/Plugins/FlexibleLayouts/p/flx-msiuae78-1lemdc::flx-msiuae78-0mo1ds::FansPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedFans": null,
+        "stepWidth": 5
+      }
+    },
+    "/Plugins/FlexibleLayouts/p/flx-msiuae78-1lemdc::flx-msiuae78-jjqgaz::FanPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedFans": null,
+        "stepWidth": 5
+      }
+    },
+    "/Plugins/FlexibleLayouts/p/flx-msiuae78-1lemdc::flx-msiuae78-qmj12r::ExtrudePanel": {
+      "schemaVersion": 1,
+      "data": {
+        "showMixingControls": true,
+        "extruderAmounts": [
+          100,
+          50,
+          20,
+          10,
+          5,
+          1
+        ],
+        "extruderFeedrates": [
+          50,
+          10,
+          5,
+          2,
+          1
+        ]
+      }
+    },
+    "/Plugins/FlexibleLayouts/p/flx-msiuae78-1lemdc::flx-msiuae78-623jzt::MovementPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedAxes": null,
+        "showHomeAllButton": true,
+        "showAxisHomeButtons": true,
+        "moveFeedrate": 6000,
+        "moveSteps": {
+          "X": [
+            300,
+            200,
+            100,
+            50,
+            10,
+            1,
+            0.1
+          ],
+          "Y": [
+            300,
+            200,
+            100,
+            50,
+            10,
+            1,
+            0.1
+          ],
+          "Z": [
+            200,
+            150,
+            50,
+            25,
+            5,
+            0.5,
+            0.05
+          ],
+          "default": [
+            300,
+            200,
+            100,
+            50,
+            10,
+            1,
+            0.1
+          ]
+        },
+        "compensationItems": [
+          "runBed",
+          "runMesh",
+          "editMesh",
+          "loadMesh",
+          "disableMeshCompensation"
+        ]
+      }
+    },
+    "/Plugins/FlexibleLayouts/p/flx-msiuae78-1lemdc::flx-msiuae78-9h5979::ToolsPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "groupTools": true,
+        "groupByExtruders": true,
+        "groupByHeaters": true,
+        "groupByOffsets": true,
+        "groupBySpindle": true,
+        "singleBedControl": false,
+        "singleChamberControl": false,
+        "showActiveTemperatures": true,
+        "showStandbyTemperatures": true,
+        "showToolNumber": true,
+        "showFilamentControls": true,
+        "promptDuringFilamentChange": true,
+        "showTurnEverythingOff": true,
+        "showExtraOnTools": false,
+        "displayedExtraOnTools": null,
+        "displayedExtraSensors": null,
+        "displayedTools": null,
+        "toolChangeMacros": [
+          "free",
+          "pre",
+          "post"
+        ],
+        "displayedBeds": null,
+        "displayedChambers": null
+      }
+    },
+    "/Plugins/FlexibleLayouts/p/flx-msiuae78-1lemdc::flx-msiuae78-u9z2zu::StatusPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedAxes": null,
+        "displayedExtruders": null,
+        "displayedProbes": null,
+        "displayedFanRPM": null,
+        "displayedSpeeds": [
+          "requested",
+          "top"
+        ],
+        "displayedSensors": [
+          "fanRPM"
+        ],
+        "positionDisplay": "toggle",
+        "showAxisUnits": true,
+        "extruderDisplay": "toggle",
+        "showExtruderUnits": true,
+        "virtualEPos": false,
+        "machineModes": []
+      }
+    },
+    "/Plugins/FlexibleLayouts/p/flx-msiuae78-1lemdc::StatusPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedAxes": null,
+        "displayedExtruders": null,
+        "displayedProbes": null,
+        "displayedFanRPM": null,
+        "displayedSpeeds": [
+          "requested",
+          "top"
+        ],
+        "displayedSensors": [
+          "fanRPM"
+        ],
+        "positionDisplay": "toggle",
+        "showAxisUnits": true,
+        "extruderDisplay": "toggle",
+        "showExtruderUnits": true,
+        "virtualEPos": false,
+        "machineModes": []
+      }
+    },
+    "/Plugins/FlexibleLayouts/p/flx-msiuae78-1lemdc::ToolsPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "groupTools": true,
+        "groupByExtruders": true,
+        "groupByHeaters": true,
+        "groupByOffsets": true,
+        "groupBySpindle": true,
+        "singleBedControl": false,
+        "singleChamberControl": false,
+        "showActiveTemperatures": true,
+        "showStandbyTemperatures": true,
+        "showToolNumber": true,
+        "showFilamentControls": true,
+        "promptDuringFilamentChange": true,
+        "showTurnEverythingOff": true,
+        "showExtraOnTools": false,
+        "displayedExtraOnTools": null,
+        "displayedExtraSensors": null,
+        "displayedTools": null,
+        "toolChangeMacros": [
+          "free",
+          "pre",
+          "post"
+        ],
+        "displayedBeds": null,
+        "displayedChambers": null
+      }
+    },
+    "/Plugins/FlexibleLayouts/p/flx-msiuae78-1lemdc::TemperatureChart": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedHeaters": null,
+        "displayedExtraSensors": [],
+        "customChartData": [],
+        "customChartRightAxis": {
+          "min": 0,
+          "max": 100
+        }
+      }
+    },
+    "/Console::StatusPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedAxes": null,
+        "displayedExtruders": null,
+        "displayedProbes": null,
+        "displayedFanRPM": null,
+        "displayedSpeeds": [
+          "requested",
+          "top"
+        ],
+        "displayedSensors": [
+          "fanRPM"
+        ],
+        "positionDisplay": "toggle",
+        "showAxisUnits": true,
+        "extruderDisplay": "toggle",
+        "showExtruderUnits": true,
+        "virtualEPos": false,
+        "machineModes": []
+      }
+    },
+    "/Console::ToolsPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "groupTools": true,
+        "groupByExtruders": true,
+        "groupByHeaters": true,
+        "groupByOffsets": true,
+        "groupBySpindle": true,
+        "singleBedControl": false,
+        "singleChamberControl": false,
+        "showActiveTemperatures": true,
+        "showStandbyTemperatures": true,
+        "showToolNumber": true,
+        "showFilamentControls": true,
+        "promptDuringFilamentChange": true,
+        "showTurnEverythingOff": true,
+        "showExtraOnTools": false,
+        "displayedExtraOnTools": null,
+        "displayedExtraSensors": null,
+        "displayedTools": null,
+        "toolChangeMacros": [
+          "free",
+          "pre",
+          "post"
+        ],
+        "displayedBeds": null,
+        "displayedChambers": null
+      }
+    },
+    "/Console::TemperatureChart": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedHeaters": null,
+        "displayedExtraSensors": [],
+        "customChartData": [],
+        "customChartRightAxis": {
+          "min": 0,
+          "max": 100
+        }
+      }
+    },
+    "/Explorer/edit/sys/globals.g::StatusPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedAxes": null,
+        "displayedExtruders": null,
+        "displayedProbes": null,
+        "displayedFanRPM": null,
+        "displayedSpeeds": [
+          "requested",
+          "top"
+        ],
+        "displayedSensors": [
+          "fanRPM"
+        ],
+        "positionDisplay": "toggle",
+        "showAxisUnits": true,
+        "extruderDisplay": "toggle",
+        "showExtruderUnits": true,
+        "virtualEPos": false,
+        "machineModes": []
+      }
+    },
+    "/Explorer/edit/sys/globals.g::ToolsPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "groupTools": true,
+        "groupByExtruders": true,
+        "groupByHeaters": true,
+        "groupByOffsets": true,
+        "groupBySpindle": true,
+        "singleBedControl": false,
+        "singleChamberControl": false,
+        "showActiveTemperatures": true,
+        "showStandbyTemperatures": true,
+        "showToolNumber": true,
+        "showFilamentControls": true,
+        "promptDuringFilamentChange": true,
+        "showTurnEverythingOff": true,
+        "showExtraOnTools": false,
+        "displayedExtraOnTools": null,
+        "displayedExtraSensors": null,
+        "displayedTools": null,
+        "toolChangeMacros": [
+          "free",
+          "pre",
+          "post"
+        ],
+        "displayedBeds": null,
+        "displayedChambers": null
+      }
+    },
+    "/Explorer/edit/sys/globals.g::TemperatureChart": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedHeaters": null,
+        "displayedExtraSensors": [],
+        "customChartData": [],
+        "customChartRightAxis": {
+          "min": 0,
+          "max": 100
+        }
+      }
+    },
+    "/Plugins/FlexibleLayouts/p/test::StatusPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedAxes": null,
+        "displayedExtruders": null,
+        "displayedProbes": null,
+        "displayedFanRPM": null,
+        "displayedSpeeds": [
+          "requested",
+          "top"
+        ],
+        "displayedSensors": [
+          "fanRPM"
+        ],
+        "positionDisplay": "toggle",
+        "showAxisUnits": true,
+        "extruderDisplay": "toggle",
+        "showExtruderUnits": true,
+        "virtualEPos": false,
+        "machineModes": []
+      }
+    },
+    "/Plugins/FlexibleLayouts/p/test::ToolsPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "groupTools": true,
+        "groupByExtruders": true,
+        "groupByHeaters": true,
+        "groupByOffsets": true,
+        "groupBySpindle": true,
+        "singleBedControl": false,
+        "singleChamberControl": false,
+        "showActiveTemperatures": true,
+        "showStandbyTemperatures": true,
+        "showToolNumber": true,
+        "showFilamentControls": true,
+        "promptDuringFilamentChange": true,
+        "showTurnEverythingOff": true,
+        "showExtraOnTools": false,
+        "displayedExtraOnTools": null,
+        "displayedExtraSensors": null,
+        "displayedTools": null,
+        "toolChangeMacros": [
+          "free",
+          "pre",
+          "post"
+        ],
+        "displayedBeds": null,
+        "displayedChambers": null
+      }
+    },
+    "/Plugins/FlexibleLayouts/p/test::TemperatureChart": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedHeaters": null,
+        "displayedExtraSensors": [],
+        "customChartData": [],
+        "customChartRightAxis": {
+          "min": 0,
+          "max": 100
+        }
+      }
+    },
+    "/Plugins/FlexibleLayouts/p/test::ExtrudePanel": {
+      "schemaVersion": 1,
+      "data": {
+        "showMixingControls": true,
+        "extruderAmounts": [
+          100,
+          50,
+          20,
+          10,
+          5,
+          1
+        ],
+        "extruderFeedrates": [
+          50,
+          10,
+          5,
+          2,
+          1
+        ]
+      }
+    },
+    "/Plugins/FlexibleLayouts/p/test::MovementPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedAxes": null,
+        "showHomeAllButton": true,
+        "showAxisHomeButtons": true,
+        "moveFeedrate": 6000,
+        "moveSteps": {
+          "X": [
+            300,
+            200,
+            100,
+            50,
+            10,
+            1,
+            0.1
+          ],
+          "Y": [
+            300,
+            200,
+            100,
+            50,
+            10,
+            1,
+            0.1
+          ],
+          "Z": [
+            200,
+            150,
+            50,
+            25,
+            5,
+            0.5,
+            0.05
+          ],
+          "default": [
+            300,
+            200,
+            100,
+            50,
+            10,
+            1,
+            0.1
+          ]
+        },
+        "compensationItems": [
+          "runBed",
+          "runMesh",
+          "editMesh",
+          "loadMesh",
+          "disableMeshCompensation"
+        ]
+      }
+    },
+    "/Plugins/FlexibleLayouts/p/test::SpeedFactorPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "upperLimit": 150,
+        "stepWidth": 5
+      }
+    },
+    "/Plugins/FlexibleLayouts/p/test::FanPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedFans": null,
+        "stepWidth": 5
+      }
+    },
+    "/Plugins/FlexibleLayouts/p/test::FileList": {
+      "schemaVersion": 1,
+      "data": {
+        "viewMode": "auto"
+      }
+    },
+    "/Plugins/FlexibleLayouts/p/all-widgets::flx-msj6ags0-18lu7l::StatusPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedAxes": null,
+        "displayedExtruders": null,
+        "displayedProbes": null,
+        "displayedFanRPM": null,
+        "displayedSpeeds": [
+          "requested",
+          "top"
+        ],
+        "displayedSensors": [
+          "fanRPM"
+        ],
+        "positionDisplay": "toggle",
+        "showAxisUnits": true,
+        "extruderDisplay": "toggle",
+        "showExtruderUnits": true,
+        "virtualEPos": false,
+        "machineModes": []
+      }
+    },
+    "/Plugins/FlexibleLayouts/p/all-widgets::flx-msj6ags0-ktijpl::ToolsPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "groupTools": true,
+        "groupByExtruders": true,
+        "groupByHeaters": true,
+        "groupByOffsets": true,
+        "groupBySpindle": true,
+        "singleBedControl": false,
+        "singleChamberControl": false,
+        "showActiveTemperatures": true,
+        "showStandbyTemperatures": true,
+        "showToolNumber": true,
+        "showFilamentControls": true,
+        "promptDuringFilamentChange": true,
+        "showTurnEverythingOff": true,
+        "showExtraOnTools": false,
+        "displayedExtraOnTools": null,
+        "displayedExtraSensors": null,
+        "displayedTools": null,
+        "toolChangeMacros": [
+          "free",
+          "pre",
+          "post"
+        ],
+        "displayedBeds": null,
+        "displayedChambers": null
+      }
+    },
+    "/Plugins/FlexibleLayouts/p/all-widgets::flx-msj6ags0-lgkj5u::MovementPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedAxes": null,
+        "showHomeAllButton": true,
+        "showAxisHomeButtons": true,
+        "moveFeedrate": 6000,
+        "moveSteps": {
+          "X": [
+            300,
+            200,
+            100,
+            50,
+            10,
+            1,
+            0.1
+          ],
+          "Y": [
+            300,
+            200,
+            100,
+            50,
+            10,
+            1,
+            0.1
+          ],
+          "Z": [
+            200,
+            150,
+            50,
+            25,
+            5,
+            0.5,
+            0.05
+          ],
+          "default": [
+            300,
+            200,
+            100,
+            50,
+            10,
+            1,
+            0.1
+          ]
+        },
+        "compensationItems": [
+          "runBed",
+          "runMesh",
+          "editMesh",
+          "loadMesh",
+          "disableMeshCompensation"
+        ]
+      }
+    },
+    "/Plugins/FlexibleLayouts/p/all-widgets::flx-msj6ags0-nf4z8o::ExtrudePanel": {
+      "schemaVersion": 1,
+      "data": {
+        "showMixingControls": true,
+        "extruderAmounts": [
+          100,
+          50,
+          20,
+          10,
+          5,
+          1
+        ],
+        "extruderFeedrates": [
+          50,
+          10,
+          5,
+          2,
+          1
+        ]
+      }
+    },
+    "/Plugins/FlexibleLayouts/p/all-widgets::flx-msj6ags0-fdioz2::FanPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedFans": null,
+        "stepWidth": 5
+      }
+    },
+    "/Plugins/FlexibleLayouts/p/all-widgets::flx-msj6ags0-d1evnc::FansPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedFans": null,
+        "stepWidth": 5
+      }
+    },
+    "/Plugins/FlexibleLayouts/p/all-widgets::flx-msj6ags0-na79aw::BabystepPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "babystepAmount": 0.05,
+        "babystepAxes": [
+          "Z"
+        ]
+      }
+    },
+    "/Plugins/FlexibleLayouts/p/all-widgets::flx-msj6ags0-eqyiua::SpeedFactorPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "upperLimit": 150,
+        "stepWidth": 5
+      }
+    },
+    "/Plugins/FlexibleLayouts/p/all-widgets::flx-msj6ags0-fdo20p::ExtrusionFactorsPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedExtruders": null,
+        "stepWidth": 1,
+        "showResetLink": true,
+        "showCurrentToolOnly": false
+      }
+    },
+    "/Plugins/FlexibleLayouts/p/all-widgets::flx-msj6ags0-2laddw::JobInfoPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedLines": [
+          "height",
+          "layerHeight",
+          "filament",
+          "generatedBy"
+        ]
+      }
+    },
+    "/Plugins/FlexibleLayouts/p/all-widgets::flx-msj6ags0-zecdvi::JobTimesPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "estimationLines": [
+          "filament",
+          "file",
+          "slicer",
+          "toPause",
+          "simulation"
+        ],
+        "dataLines": [
+          "warmUpDuration",
+          "currentLayerTime",
+          "lastLayerTime",
+          "jobDuration"
+        ]
+      }
+    },
+    "/Plugins/FlexibleLayouts/p/all-widgets::flx-msj6ags0-f1ab3j::MacroList": {
+      "schemaVersion": 1,
+      "data": {
+        "showDirectories": true,
+        "startDirectory": "",
+        "includeFilter": "",
+        "excludeFilter": ""
+      }
+    },
+    "/Plugins/FlexibleLayouts/p/all-widgets::flx-msj6ags0-vrw8uj::TemperatureChart": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedHeaters": null,
+        "displayedExtraSensors": [],
+        "customChartData": [],
+        "customChartRightAxis": {
+          "min": 0,
+          "max": 100
+        }
+      }
+    },
+    "/Plugins/FlexibleLayouts/p/all-widgets::flx-msj6ags0-y42r9q::EventList": {
+      "schemaVersion": 1,
+      "data": {
+        "sortNewestFirst": true
+      }
+    },
+    "/Plugins/FlexibleLayouts/p/all-widgets::flx-msj6ags0-zyep7c::FileList": {
+      "schemaVersion": 1,
+      "data": {
+        "viewMode": "auto"
+      }
+    },
+    "/Plugins/FlexibleLayouts/p/all-widgets::flx-msj6ags0-9hf0ny::FileList": {
+      "schemaVersion": 1,
+      "data": {
+        "viewMode": "auto"
+      }
+    },
+    "/Plugins/FlexibleLayouts/p/files::StatusPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedAxes": null,
+        "displayedExtruders": null,
+        "displayedProbes": null,
+        "displayedFanRPM": null,
+        "displayedSpeeds": [
+          "requested",
+          "top"
+        ],
+        "displayedSensors": [
+          "fanRPM"
+        ],
+        "positionDisplay": "toggle",
+        "showAxisUnits": true,
+        "extruderDisplay": "toggle",
+        "showExtruderUnits": true,
+        "virtualEPos": false,
+        "machineModes": []
+      }
+    },
+    "/Plugins/FlexibleLayouts/p/files::ToolsPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "groupTools": true,
+        "groupByExtruders": true,
+        "groupByHeaters": true,
+        "groupByOffsets": true,
+        "groupBySpindle": true,
+        "singleBedControl": false,
+        "singleChamberControl": false,
+        "showActiveTemperatures": true,
+        "showStandbyTemperatures": true,
+        "showToolNumber": true,
+        "showFilamentControls": true,
+        "promptDuringFilamentChange": true,
+        "showTurnEverythingOff": true,
+        "showExtraOnTools": false,
+        "displayedExtraOnTools": null,
+        "displayedExtraSensors": null,
+        "displayedTools": null,
+        "toolChangeMacros": [
+          "free",
+          "pre",
+          "post"
+        ],
+        "displayedBeds": null,
+        "displayedChambers": null
+      }
+    },
+    "/Plugins/FlexibleLayouts/p/files::TemperatureChart": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedHeaters": null,
+        "displayedExtraSensors": [],
+        "customChartData": [],
+        "customChartRightAxis": {
+          "min": 0,
+          "max": 100
+        }
+      }
+    },
+    "/Plugins/FlexibleLayouts/p/files::FileList": {
+      "schemaVersion": 1,
+      "data": {
+        "viewMode": "auto"
+      }
+    },
+    "/Plugins/FlexibleLayouts/p/files::flx-mu49ms98-a63gvv::FileList": {
+      "schemaVersion": 1,
+      "data": {
+        "viewMode": "auto"
+      }
+    },
+    "/Plugins/FlexibleLayouts/p/files::flx-mu49ms98-a63gvv::FileList#1": {
+      "schemaVersion": 1,
+      "data": {
+        "viewMode": "auto"
+      }
+    },
+    "/Explorer/edit/sys/homez.g::FileList": {
+      "schemaVersion": 1,
+      "data": {
+        "viewMode": "auto"
+      }
+    },
+    "/Plugins/FlexibleLayouts/p/test::JobInfoPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedLines": [
+          "height",
+          "layerHeight",
+          "filament",
+          "generatedBy"
+        ]
+      }
+    },
+    "/Plugins/FlexibleLayouts/p/test::ExtrusionFactorsPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedExtruders": null,
+        "stepWidth": 1,
+        "showResetLink": true,
+        "showCurrentToolOnly": false
+      }
+    },
+    "/Plugins/FlexibleLayouts/p/test::FansPanel": {
+      "schemaVersion": 1,
+      "data": {
+        "displayedFans": null,
+        "stepWidth": 5
+      }
+    },
+    "/Explorer/macros/SZP::FileList": {
+      "schemaVersion": 1,
+      "data": {
+        "viewMode": "auto"
+      }
+    },
+    "/Explorer/edit/gcodes/m_1a_0_body_bpm___1___1___1__9__0.4n_0.2mm_ABS_V2_300_15h1m.gcode::FileList": {
+      "schemaVersion": 1,
+      "data": {
+        "viewMode": "auto"
+      }
+    },
+    "/Explorer/edit/sys/bed_tuning.g::FileList": {
+      "schemaVersion": 1,
+      "data": {
+        "viewMode": "auto"
+      }
+    }
+  }
+}

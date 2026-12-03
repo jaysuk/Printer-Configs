@@ -1,0 +1,44 @@
+{
+	"version": 1,
+	"steps": {
+		"preflight": {
+			"done": true,
+			"updatedAt": "2026-09-11T14:03:11.011Z"
+		},
+		"heaters": {
+			"done": true,
+			"updatedAt": "2026-09-14T14:33:10.781Z"
+		},
+		"motor-current": {
+			"done": true,
+			"updatedAt": "2026-09-14T14:43:47.159Z",
+			"result": "M906 X1700 Y1700 Z1700"
+		},
+		"esteps": {
+			"done": true,
+			"updatedAt": "2026-09-14T14:36:32.781Z"
+		},
+		"flow-test": {
+			"done": true,
+			"updatedAt": "2026-09-14T14:56:14.548Z"
+		},
+		"bed-level": {
+			"done": true,
+			"updatedAt": "2026-09-14T14:56:19.097Z"
+		},
+		"first-layer": {
+			"done": true,
+			"updatedAt": "2026-09-14T16:01:36.857Z"
+		},
+		"input-shaping": {
+			"done": true,
+			"updatedAt": "2026-09-14T16:15:21.022Z"
+		},
+		"cooling": {
+			"done": false,
+			"updatedAt": "2026-09-30T18:46:06.836Z",
+			"result": ""
+		}
+	},
+	"updatedAt": "2026-09-30T18:46:06.836Z"
+}

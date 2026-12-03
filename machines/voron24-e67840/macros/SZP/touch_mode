@@ -1,0 +1,9 @@
+var threshold = 3.5
+
+if exists(param.A)
+    set var.threshold = param.A
+
+M558 K0 P11 C"124.i2c.ldc1612" F100:100:36000 T36000 H5:3 R0.75 ; H3:3 = 3 mm dive height, R0.75 s recovery delay
+M558.2 S17 R227885                                              ; higher drive current S17 for precision pass
+G31  Z0 X0 Y0                                              ; reset probe offsets (threshold set by M558.2)
+M558.3 S1 F200 V{var.threshold} H-0.02                          ; thermal compensation: on, 200 Hz, verbose, -0.1 mm/°C

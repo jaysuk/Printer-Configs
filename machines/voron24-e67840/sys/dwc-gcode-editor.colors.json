@@ -1,0 +1,28 @@
+{
+  "kind": "dwc-gcode-editor-colors",
+  "schemaVersion": 1,
+  "light": {
+    "background": "#ffffff",
+    "foreground": "#292929",
+    "keyword": "[REDACTED]",
+    "controlKeyword": "[REDACTED]",
+    "definitionKeyword": "[REDACTED]",
+    "propertyName": "#267f99",
+    "number": "#098658",
+    "string": "#a31515",
+    "atom": "#a31515",
+    "comment": "#008000"
+  },
+  "dark": {
+    "background": "#282c34",
+    "foreground": "#abb2bf",
+    "keyword": "[REDACTED]",
+    "controlKeyword": "[REDACTED]",
+    "definitionKeyword": "[REDACTED]",
+    "propertyName": "#e5c07b",
+    "number": "#d19a66",
+    "string": "#98c379",
+    "atom": "#d19a66",
+    "comment": "#7f848e"
+  }
+}
